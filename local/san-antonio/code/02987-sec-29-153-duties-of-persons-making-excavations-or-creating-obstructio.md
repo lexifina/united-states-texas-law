@@ -1,0 +1,3 @@
+# Sec. 29-153. Duties of persons making excavations or creating obstructions.
+
+Any person who shall cause to be made any excavation or obstruction in any street or right-of-way may not suffer the same to remain there beyond a time reasonably sufficient for the completion of the work and/or removal of the obstruction, and shall repair the subject portion of such street, or right-of-way so as to restore the same to its condition previous to the making of such cut or obstruction. It shall be the duty of such excavators to protect the area while such condition exists and promptly to repair the same so as to leave the street or right-of-way in as good condition as before the excavation. (Ord. No. 93319, § 1, 1-25-01)
