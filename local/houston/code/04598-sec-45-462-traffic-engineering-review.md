@@ -1,0 +1,3 @@
+# Sec. 45-462. Traffic engineering review.
+
+All applications for a traffic control permit shall be reviewed by the traffic engineer. The rules established pursuant to section 45-453 of this Code for the consideration of applications for traffic control permits shall ensure that the provision of traffic direction requested by an applicant is consistent with sound principles of traffic engineering and public mobility. Consistent with those criteria, the traffic engineer may require that certain applications also include the traffic engineer’s approval of a traffic engineering study to be provided by the applicant and prepared by a professional engineer acceptable to the traffic engineer. (Ord. No. 04-798, § 2, 7-28-04)
