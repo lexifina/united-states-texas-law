@@ -1,0 +1,5 @@
+# Sec. 29-75. Review and approval process.
+
+When, upon review of the applications, the building official is satisfied that the proposed plan meets with the requirements of this chapter and other applicable provisions of this Code and any other applicable laws, rules and regulations, a permit will be issued. If the permit is for the operation of a recreational vehicle park, it shall be conspicuously marked thereon that it is for a "Recreational Vehicle Park." On all other permits for operation of manufactured home parks there shall be marked thereon that they are for the operation of a "Manufactured Home Park." The issuance of the permit shall not excuse the permittee from obtaining any other permit required under the Construction Code for the construction of the manufactured home park or for subsequent repair or maintenance thereof. Provided, however, proposed manufactured home parks shall not be acted upon by the building official until approval of the city planning commission is first had and obtained.
+
+(Ord. No. 85-498, § 1, 4-10-85; Ord. No. 90-635, § 57, 5-23-90; Ord. No. 02-399, § 70, 5-15-02)
