@@ -1,0 +1,3 @@
+# Sec. 15-194. Intoxication; communicable disease.
+
+It shall be unlawful for an individual who appears to a reasonable person to be in an intoxicated condition, or afflicted with any open skin infection wounds capable of being transmitted through water, such as impetigo, to use any public or semipublic swimming pool. It shall be unlawful for any owner or operator of a public or semipublic swimming pool, to knowingly permit any individual in an intoxicated condition or knowingly permit any person with an open skin infection wound capable of being transmitted through water, such as impetigo, to use said public or semipublic swimming pool. (Ord. No. 94266, § 4, 8-2-01)
