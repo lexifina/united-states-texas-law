@@ -1,0 +1,5 @@
+# Sec. 29-68. Application for license; information required.
+
+Every contractor desiring to engage in the business or occupation of constructing sidewalks, curbing or gutters in public streets or other public places shall make, sign and file with the director of building inspections an application in writing, requesting the issuance of a license by the city to such contractor authorizing such contractor to engage in such business or occupation. The application shall list each person expected to manage or superintend the performance of the work for the applicant, and shall also state the names of each person owning or holding any financial interest or share of stock in any corporation applying for the license, and for each person so required to be mentioned, application shall also state the experience of the person in such construction work, stating when, how and where, and during what periods such experience was gained, and shall also state whether or not the applicant has duly conformed to all requirements of the city as to all such work theretofore done by applicant in the city and if not, why not.
+
+(Code 1959, § 35-62; Ord. No. 40639, § 1(2), 4-27-72)
