@@ -1,0 +1,3 @@
+# Sec. 40-87. Driveway openings under city’s street improvement contracts.
+
+So far as they may be applicable, the standards and procedures above set forth in section 40-86, of this Code, including the requirements for a written permit for each opening, shall also be used by the city engineer in allowing driveway openings under the city’s street improvement contracts; provided, however, the specifications to any such contracts may authorize the replacement of previously existing driveways without the necessity of obtaining a permit and, to the extent that they do so, no permit will be required. (Code 1968, § 41-87; Ord. No. 70-932, § 1, 6-16-70; Ord. No. 90-635, § 110, 5-23-90)
