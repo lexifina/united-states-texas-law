@@ -1,0 +1,7 @@
+# Sec. 40-90. Altering lines or grades when putting down permanent street pavement.
+
+The city hereby expressly reserves the right, when putting down a permanent street pavement, either by the original construction or reconstruction, to change or alter the lines and grades of such permanent pavement and of the sidewalks, driveways, curbs and gutters on the street, when in the opinion of the city council such change is necessary for the proper paving or drainage of the street, and without liability on the part of the city by reason of such change. In the event that a sidewalk or driveway, the line or grade of which is changed, is in good condition and does not, in the opinion of the city council, require entire reconstruction, the owner thereof shall be given notice, as provided for in section 40-83 of this Code, to break such sidewalk or driveway back to a point fixed by the city engineer and to remove the broken portion and reconstruct such portion on the line and grade determined by the city engineer, at the cost of such abutting owner. In the event such owner shall fail or refuse to obey the order of the city council, he shall be subject to all the penalties of this article, and the city council shall have the right to have such breaking and reconstructing to grade of such sidewalk or driveway done by a paving contractor, or other person, at the expense of the abutting owner.
+
+(Code 1968, § 41-90; Ord. No. 90-635, § 110, 5-23-90)
+
+---
