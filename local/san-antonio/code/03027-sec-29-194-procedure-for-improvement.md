@@ -1,0 +1,7 @@
+# Sec. 29-194. Procedure for improvement.
+
+All sidewalk, curbing and guttering work constructed or contracted for by the city, independently of and apart from any paving contract, shall be conducted, and proceedings and assessments therefore made and had substantially as provided by state law. The cost of the construction or repair of sidewalks and curbing when so constructed or contracted for and not included with paving work shall be payable in two (2) equal installments, the first payable thirty (30) days after the date of the certificate of the director of public works provided within the division evidencing the completion of the improvements and acceptance thereof by the city, and the second payable one (1) year after such date. The construction or repair of such sidewalk and curbing on any number of streets and for any number of separate parcels of property where situated, and through originally ordered at different dates, may be included in the same proceedings and contracts, and the improvement so ordered for each parcel of property and the street or public place upon which such property abuts shall be deemed to be separate and distinct improvements, neither affected by any other such improvement included in the same proceedings or contract. Except as stipulated within this division all pertinent provisions of state law shall apply to the construction
+
+or repair of sidewalk and curbing, and the assessments to be levied on account of the cost of such work.
+
+(Ord. No. 93319, § 1, 1-25-01)
