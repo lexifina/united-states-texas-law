@@ -1,0 +1,3 @@
+# Section. 1-a. Investment of Sinking Funds.
+
+In addition to the bonds in which by Section 1 of Article IV the City of Houston is authorized to invest its sinking fund the City of Houston is authorized and it shall have the power to invest its sinking funds in bonds of any school, navigation, road, drainage or other improvement district in any counties of the State of Texas or subdivision thereof, or in the bonds of any city in the State of Texas, provided said bonds shall have been duly approved by the Attorney General of the State of Texas and registered by the comptroller as valid and enforceable [sic] obligations. (Added by amendment December 28, 1915)
