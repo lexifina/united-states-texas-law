@@ -1,0 +1,5 @@
+# Sec. 9-202. Drilling operations, processing plants, etc., near runways or structures; plat of runways and structures.
+
+No drilling operations, structures, refineries, processing plants, machinery or storage tanks or facilities shall be located or carried on within 2,000 feet of any runway or other structure located or placed on the property described in this article, nor within 2,000 feet of the proposed location of any such runway or other structure on such property as shown on the plat attached to the original copy of Ordinance No. 62-1371, as Exhibit "A" reference to which is here made for the purpose of showing such existing and proposed runways and structures or any authorized amendment to said plat. Such plat may be amended from time to time showing additional existing or proposed runways and structures or changes in locations thereof by authorization of the city council upon request of the director. Any amended plat as authorized by the city council shall be filed in its minutes and attached to Ordinance No. 62-1371 as amended, Exhibit A.
+
+(Ord. No. 02-1184, § 1(Exh. A), 12-18-02)
