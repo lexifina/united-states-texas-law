@@ -1,0 +1,3 @@
+# Sec. 33-16. When county engineer to serve as member.
+
+A county engineer may serve as a member of the commission in the absence of the member representing his county commissioners court whenever a member of that court is serving as a duly appointed member of the commission. For purposes of this section, a “county engineer” shall mean the person officially designated as the county engineer or such other employee of the county engineering department who is designated as an alternate by the member representing his commissioners’ court. (Ord. No. 91-63, § 3, 1-9-91; Ord. No. 99-1146, § 1, 10-27-99)
