@@ -1,0 +1,6 @@
+# Sec. 9-184. Same—When and where payable; statement and invoice to accompany payments.
+
+The charge imposed by section 9-183 shall be due and payable monthly at the office of the
+AVIATION
+
+director on or before the tenth day of the calendar month following the month in which the deliveries are made. Payments shall be accompanied by a statement, verified as true and correct by the person making the same, that such payment is equal to the charge per gallon imposed by section 9-183 multiplied by the number of gallons of aircraft fuel delivered to the city airport during the preceding month. The statement shall contain a detailed listing of each invoice giving the type of fuel, number of gallons and delivery ticket number for each customer receiving said fuel, or in lieu thereof, a copy of each invoice included in the payment computation may be submitted with the payment. If the supplier is an individual, association of individuals, or partnership, the report and statement must be signed and verified by the individual, by a member of the association, or by one of the partners, as the case may be. If the supplier is a corporation, the report and the statement shall be signed and verified by its duly authorized officer or officers. (Ord. No. 02-1184, § 1(Exh. A), 12-18-02)
