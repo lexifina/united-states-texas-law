@@ -1,0 +1,5 @@
+# Sec. 31-5. Location near buildings or on public property.
+
+(a) No well shall be drilled and no permit shall be issued for any well to be drilled in any location within a drilling unit which location is nearer than 400 feet from any residence or building without the applicant’s having first secured the written permission of the owner or owners thereof; provided, however, that this requirement shall not apply to any well drilled in any location exempted by the terms of this chapter from the well-spacing requirements of this chapter.
+
+(b) No well shall be drilled within any of the streets or alleys, parks or other public property unless authorized by an ordinance duly passed by the city council; provided, however, that wells may be drilled on all federally-owned lands in the Addicks and Barker Reservoirs upon the written authorization of the building official pursuant to article II of this chapter, and without passage of any further ordinance by the city council. (Code 1968, § 30-6; Ord. No. 78-2592, § 1, 12-20-78; Ord. No. 90-635, § 67, 5-23-90)
