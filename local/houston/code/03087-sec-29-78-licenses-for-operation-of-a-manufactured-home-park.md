@@ -1,0 +1,8 @@
+# Sec. 29-78. Licenses for operation of a manufactured home park.
+
+(a) Applications for original licenses shall be in writing, signed by the applicant, accompanied by an affidavit of the applicant as to the truth of the application and shall contain: the name and address of the applicant, the location and legal
+description of the manufactured home park development, plans and specifications of the park showing the information required in section 29-73(3)a through j, and any other information that may be required by the building official so that the city can determine whether the park meets all applicable laws and ordinances. In the event that the applicant does not reside within the city or is otherwise unable to personally act as liaison with the city for purposes of this article, then he shall designate a local agent for liaison with the city and list that person’s name, telephone number and address on the application. Such agency may be changed from time to time, upon written notice to the building official. Such application shall be accompanied by the payment of an original application fee plus the annual calendar year license fee and the annual fees for each manufactured home lot in the amounts specified in section 29-160. The annual license and fees shall not be prorated.
+
+(b) Applications for annual renewal of licenses shall be made in writing by the holders of the licenses, shall be accompanied by the payment of a license and annual inspection fees for each manufactured home lot, and shall contain any change in the information submitted since the original license was issued or the latest renewal granted.
+
+(Ord. No. 85-498, § 1, 4-10-85; Ord. No. 90-635, § 57, 5-23-90)
