@@ -1,0 +1,3 @@
+# Section 4. Vacancy.
+
+In case of the death, resignation or permanent disability of the Mayor, or whenever a vacancy in the office of Mayor shall occur for any reason, the Mayor Pro Tem shall act as Mayor, and shall possess all of the rights and powers of the Mayor and perform all of his duties, under the official title, however, of "Mayor Pro Tem" until an election is ordered by the City Council to fill the vacancy in the office of Mayor, shall be called by the City Council and held within thirty days after the vacancy occurred and notice by publication given for at least twenty days, as may be required by law. (Added by amendment August 15, 1942)
