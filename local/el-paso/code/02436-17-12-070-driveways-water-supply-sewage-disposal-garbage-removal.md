@@ -1,0 +1,5 @@
+# 17.12.070 Driveways—Water supply—Sewage disposal—Garbage removal.
+
+A. Driveways in trailer courts shall be at least twenty feet wide, graded and hard-surfaced, plainly marked, and adequately lighted at night; provided, trailer courts which were already lawfully in operation on the effective date of Ordinance No. 1518, passed and approved on May 3, 1956, and so continue in operation, may continue to operate with existing lawful driveways of less width; but if the court be redesigned the twenty-foot width requirement shall be complied with.
+
+B. Trailer courts shall be provided with an adequate supply of water from the city water system or other approved water system if the city water is not available; and shall be connected to the city sewer system if such connection is available, otherwise sewage disposal shall be provided in accordance with the plumbing code and all applicable laws and ordinances. Provision shall be made for removal of garbage and waste in accordance with the garbage regulations of this code. (Prior code § 13-29)
