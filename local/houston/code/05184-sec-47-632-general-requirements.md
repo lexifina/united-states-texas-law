@@ -1,0 +1,11 @@
+# Sec. 47-632. General requirements.
+
+(a) Subject to the limitation in subsection (c) of this section, all new development and significant redevelopment subject to this article shall either obtain and continuously maintain a storm water quality permit or file an industrial activity certification. If a parcel subject to the requirements of this section is located partially in the city and partially in the unincorporated area of Harris County and storm water from any portion of the parcel drains into the MS4, a SWQ permit or IAC shall be required for the parcel. If a parcel subject to the requirements of this subsection is located partially in the city and partially in the unincorporated area of a county other than Harris County, a SWQ permit or IAC shall be required for the parcel.
+
+(b) The SWQ permit is in addition to any other construction permit required for the new development or significant redevelopment.
+
+(c) Subject to the limitations in this subsection, the obligation to have and comply with a SWQ permit shall continue in perpetuity and shall run with all the land covered by the original SWQ permit. The owner of the land shall have the obligation to have and comply with a SWQ permit unless that obligation is transferred to another person pursuant to section 47-673 of this Code. If pursuant to sections 47-673(a)(1) or 47-673(b) of this Code the obligation to comply is transferred to a homeowners’ association or a person other than the city, the homeowners’ association or the other person shall have the obligation to maintain and comply with a SWQ permit. If pursuant to section 47-673(a)(2) of this Code, the obligation to comply is transferred to the city, the obligation to obtain and continuously maintain a SWQ permit for the land covered by the SWQ permit shall cease.
+
+(d) For new development or significant redevelopment that includes, in whole or in part, the platting of a single-family residential subdivision, a SWQ permit for the single-family residential portion of the subdivision shall be obtained before the release of the plat for recordation. For all other new development or any significant redevelopment, a SWQ permit shall be obtained before the issuance of any construction permit for the new development or significant redevelopment.
+
+(Ord. No. 01-800, § 3, 8-29-01)
