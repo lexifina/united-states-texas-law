@@ -1,0 +1,5 @@
+# Sec. 47-137. Continued use of sewer after refusal to pay.
+
+Any person failing or refusing to pay the charges provided for in this article, or to deposit the proper sum in the event of a dispute as to the amount of such charges, in the time and manner provided, and who continues to discharge waste from his property into the sanitary sewer systems of the city shall be guilty of an offense and upon continuance thereof shall be fined as provided in section 1-6 of this Code. Each and every day that such violation continues shall constitute a separate offense and shall be punishable as such. The conviction of a person for such an offense shall not be a bar to the institution by the city of a suit for the collection of the delinquent charges and for an injunction to enjoin such person from discharging waste into the sanitary sewer systems of the city without complying with the provisions of this division and paying the charges established hereby.
+
+(Code 1968, § 49-110; Ord. No. 74-221, § 1, 2-6-74; Ord. No. 77-499, § 6, 3-15-77)
