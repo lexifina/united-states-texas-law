@@ -1,0 +1,7 @@
+# Sec. 40-67. Permit for work in subdivision in advance of plat approval.
+
+Any person intending to subdivide or develop as a subdivision any unplatted area within the city, in advance of submitting his proposed plat to the planning commission may, if he desires to do any of his street development work, make an application to the director containing those essentials which are stated in section 40-56 of this Code, and the director may, upon his approval of the proposed work and the payment of the fees required by this division, issue a permit therefor in all respects the same as if the work were to be done on a street as defined in section 40-41 of this Code, but the issuance of such permit shall not constitute an approval of any proposed plan or plat of the addition, and shall in no manner interfere with the right of the planning commission to withhold its approval thereof or to require changes therein before the same is approved.
+
+If any person shall do any such work in any such area without first having obtained the permit herein provided for, the planning commission shall not thereafter approve the plan of such subdivision until there is furnished to it a certificate by the director that all of the street work in such subdivision is in accordance with standards which are at least equal to the minimum standards provided in this article and are of a sort which the director would have issued a permit if one had been applied for.
+
+(Code 1968, § 41-67; Ord. No. 95-104, § 1, 1-25-95)
