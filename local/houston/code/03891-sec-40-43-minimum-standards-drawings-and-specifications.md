@@ -1,0 +1,14 @@
+# Sec. 40-43. Minimum standards, drawings and specifications.
+
+(a) There are hereby approved and adopted certain specifications, including certain drawings which have been prepared by the director covering private street work and setting forth in detail the types, sorts, grades and standards of the various materials to be used on the several types and sorts of such work referred to in section 40-41 of this Code, together with the manner, means and methods of the doing of such work. No private street work shall be done in the city except in accordance with such drawings and specifications, or in accordance with drawings, plans and specifications approved by the director which provide for a higher standard of material or work.
+
+(b) Such specifications hereby approved, securely bound together, in two identical duplicate counterparts, bear upon their faces the endorsement of the director identifying them as the specifications which have been prepared by him and submitted to the city council for approval in connection with this article. The city secretary is hereby ordered to likewise identify them under his signature and seal and to file one copy thereof as a permanent record and document in his office and to deliver the other thereof to the director to become a permanent record in his office.
+
+(c) Such minimum standards may hereafter from time to time be amended without other formality than the passage of an appropriate ordinance to such effect, appropriately identifying the new or substituted drawings or specifications, and requiring that the same (appropriately identified as above provided by the signature of the director and of the city secretary) be appended to and made a part of the specifications and drawings hereinabove approved as minimum standards.
+$\S 40-43$
+
+(d) The city council hereby approves an amendment to the drawing referred to above (to bear, however, the same drawing number it has in the past), by which there will be eliminated from such drawing the entire reference therein to "concrete post street name markers" and there will instead be placed upon such drawing an appropriate endorsement to the effect that a street name sign conforming with the requirements of Council Motion No. 5965, 1956, shall be erected at each street intersection and that specifications for the sign and erection method will be available in the office of the director.
+
+Upon a print of such revised drawing, appropriately identified as such, being delivered to him by the director, the city secretary will insert such revised drawing in such specifications as and to become a part thereof, leaving therein, however, the sheet of such drawing as originally contained therein, writing upon such original sheet an appropriate endorsement over his signature to the effect that it has been superseded by the revised drawing.
+
+(Code 1968, § 41-44; Ord. No. 90-635, § 109, 5-23-90)
