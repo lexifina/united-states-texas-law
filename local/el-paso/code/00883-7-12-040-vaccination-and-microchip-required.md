@@ -1,0 +1,3 @@
+# 7.12.040 Vaccination and microchip required.
+
+No person shall own, keep or harbor within the city any dog, cat or ferret four months of age or older unless such dog, cat or ferret has a current vaccination and implanted microchip. A dog, cat or ferret will have a current vaccination for one year. However, after April 1, 2006, a vaccination may be current for a period of three years dependent upon the type of vaccine administered. All vaccinations shall be administered according to the label recommendations of a United States Department of Agriculture (USDA) approved vaccine. The dog, cat or ferret must be re-vaccinated before the expiration of the first and each subsequent current vaccination period. (Ord. 16229 § 1 (part), 2006)
