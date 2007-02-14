@@ -1,0 +1,3 @@
+# Sec. 21-163. Issuance; expiration.
+
+Registrations shall be issued by the health officer. The director shall promulgate application forms on which applications shall be made. Upon the submission of a properly completed application form and the tender of the applicable fee, the health officer shall issue the registration. A separate application shall be required for each facility. A registration shall be valid for one year commencing on the date of its issuance and shall only apply to the facility identified on the registration. A registration is personal and may not be assigned, conveyed or transferred in any manner. (Ord. No. 92-180, § 2, 2-19-92; Ord. No. 07-208, § 3, 2-14-07)
