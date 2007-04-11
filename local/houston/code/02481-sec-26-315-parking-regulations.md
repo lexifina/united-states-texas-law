@@ -1,0 +1,5 @@
+# Sec. 26-315. Parking regulations.
+
+If the parking official determines that an application for designation meets the criteria for designation, he shall so notify the traffic engineer, including with the notification his recommendations regarding the proposed residential parking permit area. The traffic engineer, in consultation with the parking official, shall develop for the proposed residential parking permit area proposed parking regulations that shall establish the days of the week and the times of day that parking by commuter vehicles shall be prohibited in the residential parking permit area. Nothing in this article shall require the traffic engineer to develop any parking regulations for a proposed residential parking permit area for days and times the traffic engineer determines parking would interfere with traffic mobility. Parking regulations developed for residential parking permit areas for which an application is submitted after or was pending on October 19, 2005, shall not prohibit commuter vehicle parking along the portion of the blockface on which a nonresidential property faces.
+
+(Ord. No. 07-464, § 7(Exh. B), 4-11-07)
