@@ -1,0 +1,7 @@
+# Sec. 26-342. Visitor and service provider permits.
+
+(a) Upon application of any resident of a residential parking permit area, the parking official shall issue to the resident no more than the number of visitor permits or one-day visitor permits in accordance with section 26-344 that will allow motor vehicles displaying the visitor permit or one-day visitor permit to park in curbside spaces in the residential parking permit area except where or at times otherwise prohibited. Each visitor permit shall be valid for one year from the date of issuance. Each one-day visitor permit shall be valid for one 24-hour period. For purposes of this article, the resident shall be the holder of and responsible for the use of any visitor permit or one-day visitor permit issued to the resident.
+
+(b) Upon application of any resident of a residential parking permit area, the parking official shall issue to the resident no more than the number of service provider permits in accordance with section 26-344 that will allow motor vehicles displaying the service provider permit to park in curbside spaces in the residential parking permit area except where or at times otherwise prohibited. Each service provider permit shall be valid for one year from the date of issuance. For purposes of this article, the resident shall be the holder of and responsible for the use of any service provider permit issued to the resident.
+
+(Ord. No. 07-464, § 7(Exh. B), 4-11-07)
