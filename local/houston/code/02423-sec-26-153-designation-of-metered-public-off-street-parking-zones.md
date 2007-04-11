@@ -1,0 +1,7 @@
+# Sec. 26-153. Designation of metered public off-street parking zones.
+
+(a) The parking official, with the approval of the department director under whose jurisdiction the property is placed, is hereby authorized to designate any portion or section of any area within any public ground or lands owned or controlled by the city as a public metered off-street parking zone within which parking shall be controlled by parking meters whenever the parking official shall find and determine that the use of public property or any public building, structure or activity situated thereon or adjacent thereto will be benefitted by the control of such parking, or access to such ground, buildings or activity will be made more readily available to a larger number of citizens, or congested traffic and parking conditions will be thereby alleviated. In the zones so designated, the parking official shall, with the approval of the department director under whose jurisdiction the property is placed, designate the maximum parking time for each parking meter, basing his designation on the fact finding above set forth.
+
+(b) Whenever so designated, any such public metered off-street parking zone shall be considered a "street" as such term is used in other provisions of this chapter and such other provisions shall govern the use of such zones by the public; but such zones shall not thereby become streets for all purposes unless expressly recognized as such by the city council.
+
+(Ord. No. 07-464, § 7(Exh. B), 4-11-07)
