@@ -1,0 +1,5 @@
+# Sec. 13-5. Emergency management volunteer units.
+
+The emergency management coordinator may organize emergency management volunteer units and prescribe qualifications for volunteers to staff the units. Volunteers may be dismissed by the emergency management coordinator at any time, shall receive no salary, wage, or other compensation whatsoever, shall not be entitled to any pension rights, local or state civil service rights, or other rights and privileges of employees of the city, and shall not for any purpose be deemed employees of the city. The emergency management coordinator may cause members of the volunteer units to be given such instruction and training as will ensure that each unit is well organized and coordinated to protect life and property in the city in the event of a disaster. The emergency management coordinator may delegate certain functions of his or her office to volunteers. The emergency management coordinator shall ensure that each volunteer meets all qualifications required by state or federal law and takes the oaths required by state and federal law, if any, before entering upon his duties.
+
+(Ord. No. 07-490, § 1, 4-18-07)
