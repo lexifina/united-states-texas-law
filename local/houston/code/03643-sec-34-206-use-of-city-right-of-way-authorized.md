@@ -1,0 +1,3 @@
+# Sec. 34-206. Use of city right-of-way authorized.
+
+The department is hereby authorized to utilize those portions of the city’s rights-of-way where such use is necessary to accommodate the siting of a camera or part of the transmission system as part of the program. Before any public right-of-way may be used, the department shall consult with the city engineer and the city legal department to determine if the proposed use of the right-of-way will impair the city’s primary use of said right-of-way or pose any legal issues with regard to the city’s right to so use said right-of-way. Any installation of any program equipment in the right-of-way must be approved in advance by the city engineer and the chief of police. (Ord. No. 07-704, § 2, 6-13-07)
