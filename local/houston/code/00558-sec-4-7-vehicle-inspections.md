@@ -1,0 +1,5 @@
+# Sec. 4-7. Vehicle inspections.
+
+The health officer shall cause all emergency ambulances, including those operated by the fire department, to be inspected before being placed in service and thereafter annually, as well as on a spot inspection basis. In the event an emergency ambulance fails to pass inspection, the health officer shall notify the emergency ambulance operator or the chief of the fire department to correct the defects noted in the inspection and, after such notification, the health officer shall cause such ambulance to be reinspected for compliance. If, upon such reinspection, the defects noted in the original inspection have not been corrected, the vehicle decals shall be removed from the ambulance by the health officer and shall only be replaced upon such ambulance after the defects have been corrected. Inspections provided for herein may also be made by any police officer of the city or any authorized employee of the department of administration and regulatory affairs of the city.
+
+(Code 1968, § 5-7; Ord. No. 70-1518, § 6, 9-16-70; Ord. No. 79-1817, § 1, 10-23-79; Ord. No. 05-939, § 3, 8-3-05; Ord. No. 08-52, § 9, 1-16-08, eff. 1-26-08)
