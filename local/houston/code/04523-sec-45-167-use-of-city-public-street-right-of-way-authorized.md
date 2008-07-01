@@ -1,0 +1,3 @@
+# Sec. 45-167. Use of city public street right-of-way authorized.
+
+The department is hereby authorized to utilize those portions of the city's public street right-of-way where such use is necessary to accommodate the placement of a feedback sign as part of the program. Before any public way may be used, the traffic engineer and the legal department shall consult to determine if the proposed use of the public way will impair the city's primary use of said public way or pose any legal issues with regard to the city's right to so use said public way. Any installation of any program equipment in the public way must be approved in advance by the traffic engineer. (Ord. No. 08-614, § 2, 7-1-08)
