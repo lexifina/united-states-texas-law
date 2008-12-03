@@ -1,0 +1,3 @@
+# Sec. 9-351. Applicability.
+
+This article shall apply to all present or future development within an airport land use envelope, as that term is defined herein, which is either within the city limits or the city’s extraterritorial jurisdiction, or is the subject of an interlocal agreement with a governmental entity whose jurisdiction extends to land within such airport land use envelope. No land, body of water, or structure shall be used or permitted to be used and no structures shall be hereafter erected, constructed, moved or reconstructed, structurally altered or maintained for any purpose in the identified airport land use envelopes except in compliance with the restrictions, limitations and prohibitions contained in this article. (Ord. No. 08-1052, § 2, 12-3-08)
