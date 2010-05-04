@@ -1,0 +1,3 @@
+# 20.02.897 Sign, changeable electronic variable message.
+
+Changeable electronic variable message sign, also referred to by the acronym CEVM, means a sign which uses electronic means to display changeable or intermittent images, such as by turning on or off various lighting elements including any illuminated sign on which such illumination is not kept stationary or constant in intensity and color at all times when such sign is in use. The term includes display technology such as LED (light emitting diode) or digital displays which can vary in color or intensity, or any system which is functionally equivalent. (Ord. 16653 § 2 (part), 2007) (Ord. No. 17318, § 1, 5-4-2010)
