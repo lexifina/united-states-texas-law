@@ -1,0 +1,3 @@
+# 20.02.940 Sign, on-premise.
+
+On-premises sign, also called "on-site sign" means a sign advertising an establishment, business, person, activity, good, product or service located on the premises where the sign is installed and maintained. In the context of construction signs, all establishments involved in the construction are considered on-premises during the time of construction. In the cases of a redevelopment project or shopping center or business center, any sign located within the project is considered on-premises as to any establishment located in the same project or center. (Ord. 16653 § 2 (part), 2007) (Ord. No. 17318, § 1, 5-4-2010)
