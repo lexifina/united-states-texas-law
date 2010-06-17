@@ -1,0 +1,3 @@
+# Sec. 5-19. Leash and pooper scooper required.
+
+An animal owner or keeper shall not walk an animal without a leash restraint, and shall not guide or take animals onto the yards or driveways of property not owned, leased or occupied by the animal owner for the purpose of allowing the animal to defecate, but shall keep the animal in the public right-of-way, and shall carry a container and implement for the sanitary removal of the animal's fecal matter from the public sidewalk and public right-of-way adjacent to any property with a structure or other improvements thereon. (Ord. No. 2010-06-17-0555, § 1, 6-17-10)
