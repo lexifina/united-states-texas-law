@@ -1,0 +1,5 @@
+# 19.27.020 Subdivision application.
+
+A filed subdivision application or any portion thereof, for property within the Hillside Development Area shall follow the general procedural requirements for plat review and approval as provided in Chapter 19.37 of this title. The city manager, or designee, shall make a report of the staff’s written comments and recommendations in writing to the city plan commission, or city manager, or designee where administrative approval is authorized, prior to any action on the subdivision application. However, prior to city plan commission action, all subdivision applications within the Hillside Development Area shall be presented to the open space advisory board for advice and comments, provided, however, that failure of the open space advisory board to provide comments to the city plan commission prior to the city plan commission meeting in which the plat will be considered, shall not prevent the city plan commission from taking action on the plat and shall not be a basis for denial of the plat if the plat conforms all other provisions of Title 19.
+
+(Ord. No. 17349, § 2, 7-13-2010)
