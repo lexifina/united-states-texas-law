@@ -1,0 +1,5 @@
+# F. Improvements Completion Schedule.
+
+The developer participation agreement or development agreement shall contain a completion schedule for improvements proposed by a sub-divider and shall be submitted to the city manager or designee at the time the final plat application is filed. Improvement(s) to be provided by a subdivider pursuant to this chapter shall be shown on the subdivision improvement plans as required in Chapter 19.20. Construction of the improvement(s) shall be completed in accordance with the time periods specified in the developer participation agreement or development agreement. Failure to complete the improvement(s) within the approved schedule shall be a violation of this chapter.
+
+G. As part of the developer participation agreement or development agreement, the developer shall provide a performance bond or irrevocable letter of credit and a payment bond if required by statute, to the planning official for the value of the proposed improvements at the final plat application for the plat receiving the credit. (Ord. 16882 § 2(part), 2008) (Ord. No. 17236, § 6, 11-10-2009; Ord. No. 17238, § 2, 1-17-2009; Ord. No. 17396, § 18, 8-24-2010)
