@@ -1,0 +1,3 @@
+# 15.20.030 Administration.
+
+The city manager shall, to the extent that the duties and responsibilities established in Section 15.20.040 have not been delegated or assumed by another person, agency, department or entity pursuant to other ordinances adopted by the city, designate the stormwater administrator who shall then undertake the duties and responsibilities established in Section 15.20.040, and administer and coordinate the implementation and enforcement of all provisions of this chapter. (Ord. 14456 § 1, 2000: Ord. 13477 § 1 (part), 1998) (Ord. No. 17393, § 11, 8-24-2010, eff. 9-1-2010)
