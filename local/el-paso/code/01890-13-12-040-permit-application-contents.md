@@ -1,0 +1,7 @@
+# 13.12.040 Permit—Application—Contents.
+
+A. Application for such permit shall be made to the permit official as provided in Section 13.12.020(C) on forms provided by the city. Each such application shall show the address of the property where the driveway is to be located, the width of the driveway requested, the location of the driveway requested with respect to street intersections and private property lines, the location of any other existing driveways serving the same property, if any, and such other information as may be requested by the city. Additionally, an applicant requesting a driveway permit shall be responsible for contacting a "one call" notification system servicing the area, and will be required to furnish a verification number confirming that such a "one call" has been made a part of the application for permit. This requirement, however shall create no duty, express or implied, on the part of the city to verify that such a "one call" has been made by the applicant.
+
+B. No such permit shall be issued by the permit official until the location and design of the proposed construction has been approved by the traffic engineer, nor until curb and driveway grades and elevations have been approved by the permit official. (Ord. 16982 § 5 (part), 2008; Ord. 13956 §§ 22, 23, 1999; Ord. 13062 § 20, 1997; Ord. 12247 (part), 1995: Ord. 11707 § 2, 1993; prior code § 19-32)
+
+(Ord. No. 17391, § 9, 8-24-2010, eff. 9-1-2010)
