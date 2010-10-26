@@ -1,0 +1,5 @@
+# 20.04.060 Planning division.
+
+A. Pursuant to this Code, the planning division, as provided for by ordinance of the city, serves as an administrative and staff agency responsible to the mayor and city council, to the city plan commission and to the zoning board of adjustment. The planning division and the planning official have authority for processing proposals to change the text and map of this title and for processing master zoning plan applications, site plan approval applications, applications for special permits and zoning board of adjustment applications.
+
+B. All applications for zoning change or amendment, approval of a master zoning plan or detailed site plan, or for special permit shall be first filed with the executive secretary of the city plan commission, who shall have responsibility for coordination of the staff review process to include, if applicable, submission to the open space advisory board. (Ord. 16653 § 2 (part), 2007) (Ord. No. 17358, § 1, 7-20-2010; Ord. No. 17442, § 5, 10-26-2010)
