@@ -1,0 +1,3 @@
+# 20.14.090 Bicycle parking required.
+
+Bicycle parking facilities shall be provided for new buildings or facilities, additions to or enlargements of existing buildings, or for changes in the use of buildings or facilities that result in the need for additional auto parking facilities in accordance with the parking requirements in Article I of this chapter and where required in table, Section 20.14.050(C). The planning official is authorized to approve modifications to these standards when the applicant successfully demonstrates that the proposed alternative layout, location, design or type of racking meets the intent of these standards. (Ord. 16653 § 2 (part), 2007) (Ord. No. 17442, § 37, 10-26-2010)
