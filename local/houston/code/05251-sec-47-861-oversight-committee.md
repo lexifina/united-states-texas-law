@@ -1,0 +1,7 @@
+# Sec. 47-861. Oversight committee.
+
+There shall be created an oversight committee of nine members, four members to be appointed by the mayor, including the committee chair, and five members to be appointed by city council, whose members shall advise the city on drainage project priorities and process. The committee will consist of individuals with significant backgrounds in community development, infrastructure assessments, and other appropriate qualifications. Contractors, engineers or firms participating in any city drainage system project will be ineligible to serve on the committee. Within 12 months following the appointment of the committee, the committee shall recommend to city council principles and guidelines by which future drainage projects shall be selected, and shall present to city council a proposed ten-year plan identifying drainage and street improvements recommended for construction with funding collected by the city pursuant to this article. Following presentment of said plan to city council, and after any amendments thereof by city council have been considered, the council shall approve the plan for implementation. The plan may thereafter be reviewed periodically by the city council and may be amended as appropriate. Following approval of the plan by city council, the plan shall be placed on the City’s website or other public location for public viewing.
+
+The oversight committee shall be in place by July 1, 2011.
+
+(Ord. No. 2011-254, § 2, 4-6-2011)
