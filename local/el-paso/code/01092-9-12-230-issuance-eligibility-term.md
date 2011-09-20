@@ -1,0 +1,5 @@
+# 9.12.230 Issuance—Eligibility—Term.
+
+A food protection management certificate shall be issued to each person who successfully completes the food protection management certification program conducted by the director. Such certificate is valid for a two-year period and shall be renewed within sixty days of the expiration date to remain valid. Food protection management personnel who fail the food protection management certification test shall be required to retake and successfully pass the food protection management certification test within thirty days, or he or she will be required to retake the food protection management certification course and pay the fee as described in Section 9.12.240 B. A food protection management certificate issued by the director upon completion of a recognized food protection management course not provided by the director but approved by the director will be valid for two years from date of issuance.
+
+(Ord. 17162, § 1, 8-11-2009; Ord. No. 17649, § 9, 9-20-2011)
