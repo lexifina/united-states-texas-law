@@ -1,0 +1,3 @@
+# 12.68.040 Notice of violation—Correction period—Complaint.
+
+The traffic engineer shall have a written notice served upon the owner or occupant of any property upon which any violation of any section in this chapter exists to correct the condition which constitutes a violation herein within ten days after service of this notice. Service of the notice may be accomplished by sending same to the owner or occupant by certified mail or by personal service upon the owner or occupant. If such condition is not corrected by the end of such ten-day period, the code enforcement division or other designees of the city manager shall file a complaint in corporation court against such owner or occupant. (Prior code § 20-157.4) (Ord. No. 17690, § 24, 12-6-2011)
