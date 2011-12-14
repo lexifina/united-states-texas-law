@@ -1,0 +1,5 @@
+# Sec. 2-283. Fees for review of plans or specifications.
+
+Plan review fees shall be charged in any instance in which city engineer is requested to review plans or specifications to ensure compliance with the city’s water, wastewater, drainage, street paving, and traffic infrastructure standards. An administrative fee shall also be payable in full upon submission of plans or specifications to the city engineer. Plan review fees for the initial submittal shall be payable as follows: (1) 25 percent of the total plan review fee (nonrefundable) shall be paid upon submission of plans or specifications for review, and (2) the remainder of the total plan review fee shall be paid upon completion of the review. Plan review fees for additional pages for a resubmittal shall be paid in full upon resubmission of plans or specifications for review. The fee amounts are stated for this provision in the city fee schedule. Payment of the fees is a condition of the processing of any request for review of plans or specifications.
+
+(Ord. No. 05-820, § 11a, 6-22-05; Ord. No. 2011-1168, § 13, 12-14-2011)
