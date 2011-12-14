@@ -1,0 +1,16 @@
+# Sec. 47-316. Wastewater impact fees, in general.
+
+(a) Except as otherwise provided herein, each new development within the city’s wastewater benefit area shall pay an impact fee for wastewater facilities necessitated by and attributable to that development as provided in this division. Wastewater impact fees shall be assessed against and collected from new development on the basis of service units. The wastewater benefit area is established by the city council and may be amended from time to time.
+
+(b) The maximum wastewater impact fee per service unit that is assessed against new developments is established for this provision in the city fee schedule, per service unit, and the wastewater
+
+*Editor’s note—Section 3 of Ord. No. 90-675, adopted June 6, 1990, amended Ch. 47, Art. IX, Div. 3 to read as herein set forth. Prior to such amendment, Div. 3, §§ 47-321—47-324, pertained to capital recovery charges and derived from §§ 49-271—49-274 of the 1968 Code; Ord. No. 83-650, § 1, adopted May 3, 1983; and Ord. No. 84-1964, §§ 1, 2, adopted Dec. 27, 1984.
+
+impact fee per service unit that shall be collected from new development is stated for this provision in the city fee schedule, per service unit. Beginning in 2011, the wastewater impact fee shall remain unchanged until the water impact fee equals or exceeds wastewater impact fee in dollar value. On July 1 of each year after the water impact fee equals or exceeds the wastewater impact fee established pursuant to section 47-384 of this Code, wastewater impact fees shall be adjusted by an amount equal to the percentage increase (if any) in the designated index for the preceding calendar year multiplied by the amount of the wastewater impact fee for the then-current year, but shall never exceed the maximum wastewater impact fee established herein. The director shall annually calculate the effective wastewater impact fee on or before June 1 of each year and make it available in his office upon request for public inspection.
+
+For purposes of this subsection, the term designated index shall mean the United States Producers Price Index for All Commodities (1982=100), as published by the Bureau of Labor Statistics, U.S. Department of Labor. If such index is subject to adjustment later, then the city shall use the adjusted index, together with any correlation factor necessary to relate the later adjusted index to the earlier index, as published by the entity publishing the index, or if such publication is discontinued, the designated index shall then refer to comparable statistics on changes in the cost of living for urban consumers as the same may be computed and published by an agency of the United States or by a responsible financial periodical of recognized authority, which agency or periodical shall be selected by the city.
+
+(c) The city council may amend wastewater impact fees to be collected from new developments without amending the wastewater capital improvements plan adopted herein, as long as the impact fees to be collected do not exceed the maximum impact fees per service unit that may be assessed for such facilities.
+
+(Ord. No. 02-517, § 4, 6-26-02; Ord. No. 05-958, § 3, 8-24-05; Ord. No. 2010-482, § 4, 6-30-2010; Ord. No. 2010-583, § 3, 7-28-2010; Ord. No. 2011-1168, § 13, 12-14-2011)
+$\S 47-317$
