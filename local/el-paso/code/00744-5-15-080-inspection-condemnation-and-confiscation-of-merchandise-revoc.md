@@ -1,0 +1,5 @@
+# 5.15.080 Inspection, condemnation and confiscation of merchandise—Revocation of license.
+
+It shall be the duty of the permit official, code enforcement division, or of the peace officers of the city, to inspect merchandise offered for sale in the city by a vendor or solicitor, and such officials, inspectors and peace officers shall have the power to condemn and confiscate any merchandise which they deem to be unsafe or otherwise unfit for sale to the public, or which they deem to be misrepresented as to grade, quality or condition. Such condemnation shall remain in effect as long as necessary to protect the public from the danger which is being prevented by the condemnation. After conducting a hearing, the chief of police may revoke the license of any person who shall offer for sale merchandise which is unsafe or unfit for sale to the public, or who shall intentionally misrepresent the quality, grade or conditions of any merchandise offered for sale.
+
+(Ord. No. 17691, § 1, 12-6-2011, eff. 2-29-2012)
