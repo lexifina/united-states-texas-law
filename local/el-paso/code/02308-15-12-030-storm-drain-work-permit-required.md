@@ -1,0 +1,3 @@
+# 15.12.030 Storm drain work—Permit required.
+
+No person shall fill, improve or create any obstruction to, or interference with, any ditch or natural drainage channel that will in any manner obstruct the flow of water or change the direction, volume or force of water discharged through such ditch or drainage channel carrying stormwater, except upon the issuance of a permit from the city engineer or other designee of the city manager. (Ord. 14805 (part), 2001: Ord. 13152 § 125, 1997: prior code § 23-3) (Ord. No. 17393, § 7, 8-24-2010, eff. 9-1-2010; Ord. No. 17808, § 8, 6-5-2012, eff. 6-11-2012)
