@@ -1,0 +1,4 @@
+# 13.24.090 Motor vehicles.
+
+No person shall drive, or ride in or on, any motor vehicle, four-wheeler, all terrain vehicle, motorcycle, go cart, dirt bike, or any other similar motorized device except for a motorized wheelchair, in any city park or trail, except licensed vehicles may drive or travel on streets that are graded or surfaced for vehicular travel and of sufficient width for use by the vehicle. Provided this section shall not apply to the following persons when engaged in the performance of their duties: Peace officers, ambulance operators or attendants, physicians, employees of the city, employees of a public utility company, or persons under contract with the city performing construction, maintenance, or other necessary work in city park or a trail.
+(Ord. No. 17845, § 1, 7-31-2012)
