@@ -1,0 +1,6 @@
+# Section 3. Referendum.
+
+If prior to the date when an ordinance or resolution shall take effect, or within thirty days after the publication of same, whichever is later, a petition signed and verified, as required in section 2(a) hereof, by the qualified voters equal in number to ten percent of the total vote cast as calculated in accordance with Article V, Section 10 of this Charter, shall be filed with the City Secretary, protesting against the enactment or enforcement of such ordinance or resolution, it shall be suspended from taking effect and no action theretofore taken under such ordinance or resolution shall be legal and valid. Immediately upon the filing of such petition the City Secretary shall do all things required by section 2(b) of this Article. Thereupon the Council shall immediately reconsider such ordinance or resolution and, if it does not entirely repeal the same, shall submit it to popular vote at the next city general election, or the Council may, in its discretion, call a special election for that purpose; and such ordinance or resolution shall not take effect unless a majority of the qualified voters voting
+Art. VII-b, § 3
+
+thereon at such election shall vote in favor thereof. (Added by amendment October 15, 1913; amended November 6, 2012)
