@@ -1,0 +1,3 @@
+# Sec. 7-91. Purchasing or receiving goods from minors.
+
+No dealer shall purchase or otherwise receive in the course of his business any item, ownership of which is claimed by any minor, or which may be in the possession of or under control of a minor, unless the minor’s parent or guardian shall state in writing, that the transaction is taking place with the parent’s or guardian’s full knowledge and consent. It shall be the duty of the dealer to preserve and keep on file, and available for inspection, the written statements of consent, for a period of three years. (Ord. No. 2013-111, § 18, 2-6-2013)
