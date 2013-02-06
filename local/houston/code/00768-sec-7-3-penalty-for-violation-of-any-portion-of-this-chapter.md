@@ -1,0 +1,3 @@
+# Sec. 7-3. Penalty for violation of any portion of this chapter.
+
+Any person who owns or operates any business governed by this chapter but does not have a valid license therefor or any person who shall violate any portion of this chapter shall be guilty of a misdemeanor and, upon conviction thereof shall be punished by a fine of not less than $100.00 nor more than $ 500.00. Each day the owner/operator/person permits the sale or purchase of any goods from the unlicensed business or violates any provision of this chapter shall constitute a separate offense. (Ord. No. 09-410, § 3, 5-13-09; Ord. No. 2013-111, § 5, 2-6-2013)
