@@ -1,0 +1,11 @@
+# Sec. 7-20. Records required to be kept.
+
+(a) Every person engaged in the business of buying, trading or otherwise receiving antique items shall keep at his place of business a record book, in a form approved by the chief of police, in which he shall enter daily a full description of all personal property purchased or otherwise received at his licensed place of business. The description shall include the date and hour of receipt, the name and address of the person or place of business from which the item was received, and the driver’s license or Texas personal identification certificate number of the person selling or otherwise giving the items. All entries in the record book shall be made legibly.
+
+(b) In addition to the requirements set out in subsection (a) hereof, the property shall be fully described including, where customary in the business, the size, weight, material, length, number of items, capacity, and any other designations or descriptions customarily employed in the sale and purchase of the items.
+
+(c) The licensee, his agents or employees shall provide a receipt to the seller or transferor of the property. Each receipt shall be consecutively numbered and shall be dated on the actual date of the transaction and shall list the items sold or otherwise transferred. An accurate copy or record of receipts obtained shall be retained for a period of not less than two years, and shall be available for inspection upon request during business hours by any peace officer or authorized inspector of the department of administration and regulatory affairs.
+
+(d) Every person engaged in the business of buying, trading or otherwise receiving antique items shall, upon request, submit and exhibit the various business records which are required to be maintained for inspection or copying to any peace officer or authorized inspector of the authorized inspector of the department of administration and regulatory affairs. Failure to maintain or to so permit the examination or copying of the records when required shall be a misdemeanor.
+
+(Code 1968, § 6½-5; Ord. No. 76-146, § 1(5), 2-3-76; Ord. No. 08-52, § 22, 1-16-08, eff. 1-26-08; Ord. No. 09-410, § 4, 5-13-09; Ord. No. 2013-111, § 14, 2-6-2013)
