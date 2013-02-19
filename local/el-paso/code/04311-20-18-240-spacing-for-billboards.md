@@ -1,0 +1,9 @@
+# 20.18.240 Spacing for billboards.
+
+A. New Static, Non-CEVM billboards, and new CEVM billboards shall be spaced 1,500 feet apart from other static and CEVM billboards on the same side of the street or road
+
+B. All measurements made under this subsection are in feet and measured linearly perpendicular from a point on the outside edge of the display face of the sign along the roadway from which it is to be viewed, except that the measurements between a CEVM billboard and another CEVM billboard shall also wrap (continue around) the corner of any block face along the same block, but shall not cross the ROW.
+
+C. Spacing requirements for any signs shall not be diminished by an arterial, structure, or natural feature, except as provided in Section 20.18.200 C
+
+(Ord. No. 17317, § 3, 5-4-2010; Ord. No. 17960, § 11, 2-19-2013)
