@@ -1,0 +1,3 @@
+# 20.02.1129 Utility green space.
+
+"Utility green space" means an area of protected or conserved land, larger than ten acres, where development is limited or controlled to preserve large areas of undisturbed open space as its primary purpose, while still permitting passive recreational uses and necessary water, wastewater and stormwater utility systems as secondary purposes to the area. Utility green space shall be shown within the boundaries of any required land study, subdivision plat, detailed site development plan, master zoning plan, SmartCode regulating plan, or any other platting or zoning document as may be required by the city. (Ord. No. 17904, § 1, 11-6-2012; Ord. No. 17967, § 1, 3-5-2013)
