@@ -1,0 +1,3 @@
+# 19.03.060 Expiration and extension.
+
+The approval of a preliminary plat application shall remain in effect for a period of three years from the date of approval by the city plan commission, during which period the applicant shall submit and receive approval for subdivision improvement plans and a final plat for the land subject to the preliminary plat. If subdivision improvement plans and a final plat application have not been approved within the three-year period, the preliminary plat application, unless extended in accordance with Chapter 19.41, shall expire and the preliminary plat shall be null and void. (Ord. 16882 § 2 (part), 2008) (Ord. No. 18056, § 6, 8-6-2013)
