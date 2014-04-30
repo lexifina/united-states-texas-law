@@ -1,0 +1,6 @@
+# Sec. 29-91. Recreational area.
+
+Not less than eight percent of the gross site area shall be devoted to recreational facilities, generally provided in a central location. In large developments, recreation facilities can be decentralized with each location at least $2/3$ of an acre. Recreation areas may include space for community buildings and community use facilities, such as indoor recreation areas, swimming pools, hobby and repair shops, and service buildings. Where compliance with this provision results in undue hardship and/or individual site areas are substantially above minimum standards and provide for sufficient outdoor recreation, an exemption may be granted to an extent that an absolute minimum of 100 square feet per lot shall constitute the land area which may be considered sufficient for the site of a centralized recreation area, provided that no recreation area shall contain less than 5,000 square feet. Application for such a variance shall be made to the planning commission and the said commission shall consider an application in the same manner as established for the consideration of variances under chapters 41 and 42.
+
+(Ord. No. 85-498, § 1, 4-10-85; Ord. No. 2014-364, § 2, 4-30-2014)
+$\S$ 29-92
