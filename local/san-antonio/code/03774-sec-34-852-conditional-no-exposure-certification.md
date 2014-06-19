@@ -1,0 +1,5 @@
+# Sec. 34-852. Conditional no exposure certification.
+
+Facilities regulated under the industrial activities described by one or more sectors of the MSGP may be excluded from permit requirements if there is no exposure of industrial materials or activities to precipitation or runoff. To qualify for this conditional exclusion from permit requirements, the operator must apply to the TCEQ for the NEC permit exclusion and provide certification that those regulated industrial activities and materials mobilized by storm water are isolated from storm water and storm water runoff by storm resistant shelters (as defined in the MSGP). Facilities that qualify for this exclusion shall provide a copy of the NEC to SAWS upon request. Facilities that operate under a conditional NEC exclusion are subject to inspection to verify compliance. Facilities that previously qualified for a NEC and have made changes in their industrial process resulting in exposure must obtain a MSGP to discharge storm water associated with industrial activities.
+
+(Ord. No. 2014-06-19-0472, § 1(Exh. A), 6-19-14)
