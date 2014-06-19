@@ -1,0 +1,3 @@
+# Sec. 34-569. Application for permit—Information required.
+
+Every application for a permit for the drilling, construction, repair, or plugging of a well or the construction of an injection well for the purpose of an earth-coupled heat exchange system, shall be considered incomplete unless all information requested by the SAWS application form has been provided. The SAWS RPC Department shall maintain and update permit application terms to request all information necessary to carry out the intent of this division and to assure protection of the ground water aquifers by detecting and preventing the drilling or use of wells in a manner that may cause damage to or waste of water in an aquifer. (Ord. No. 2014-06-19-0472, § 1(Exh. A), 6-19-14)
