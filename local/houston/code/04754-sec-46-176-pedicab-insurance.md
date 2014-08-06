@@ -1,0 +1,11 @@
+# Sec. 46-176. Pedicab insurance.
+
+(a) Before any permit shall be issued to any person, or before renewal of any permit shall be granted, the applicant shall file with the director a commercial general liability insurance policy evidencing insurance coverage complying with the requirements contained in subsection (b) of this section.
+
+(b) The insurance required in subsection (a) shall be in the form of commercial general liability policy. The required policy shall name the city as an additional insured and be issued by either a company listed as an authorized general liability lines carrier on the Texas Department of Insurance’s List of Authorized Insurance Companies or a surplus lines insurer listed on the Texas Department of Insurance’s list of Eligible Surplus Lines Insurance Companies. The eligible surplus lines insurance company is required to have a Best’s Rating of at least B+ and a Best’s Financial Size Category of Class VI or better according to the most current edition of Best’s Key Rating Guide, Property-Casualty, United States. The insurance shall be a policy of commercial general liability insurance, including broad form coverage, products and completed operations, and personal injury and advertising injury in an amount not less than $1,000,000.00 12-month aggregate, and $1,000,000.00 per occurrence.
+
+(c) Additionally, the policy must include an endorsement requiring 30 days’ written notice of termination or cancellation to the director and an endorsement requiring ten days’ written notice of non-payment to the director. In the event that a policy terminates or is cancelled without replacement, then each permit to which it pertains shall be suspended, and all pedicabs within such coverage may not be operated. If a proper replacement policy is not provided to the director on or before the tenth business day after the date of termination or cancellation of the policy, the permit shall automatically terminate. Proof of insurance required in subsection (b) shall be carried by licensees at all times while operating a pedicab and shall be accepted only in the authorized form approved by the Texas Department of Insurance for that purpose.
+
+(Ord. No. 2014-754, § 2(Exh. A), 8-6-2014)
+
+Secs. 46-177—46-190. Reserved.
