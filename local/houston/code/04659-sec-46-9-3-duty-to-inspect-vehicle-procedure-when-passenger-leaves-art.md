@@ -1,0 +1,7 @@
+# Sec. 46-9.3. Duty to inspect vehicle; procedure when passenger leaves article in vehicle for hire.
+
+(a) Each licensee shall inspect his vehicle for hire before going on duty and after discharging each passenger to see that the vehicle is free of cigars, cigarettes, papers, bottles, and anything that could cause offensive or objectionable odors. He shall check the interior of the vehicle and the trunk, if applicable, to see that no articles have been left in the vehicle after each passenger reaches his destination. In the event a passenger should leave any article in the vehicle, the licensee shall immediately notify the permittee or registrant and shall immediately return the article to the owner, the permittee, the registrant, a company representative, or a customer service liaison before making another trip.
+
+(b) The permittee, registrant, company representative, or customer service liaison shall keep the article for a period of not more than ten days and, if the owner of the article has not called for it within that period of time, shall then deliver the lost article to the office of the chief of police. The chief of police shall give the permittee, registrant, company representative, or customer service liaison a receipt for the article and, following any holding period required for the redemption, shall cause the item to be disposed of in accordance with applicable law.
+
+(Ord. No. 2014-754, § 2(Exh. A), 8-6-2014)
