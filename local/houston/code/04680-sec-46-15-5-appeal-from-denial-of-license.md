@@ -1,0 +1,5 @@
+# Sec. 46-15.5. Appeal from denial of license.
+
+An applicant aggrieved with the decision of the director denying an application for a license under any provision of this article may appeal the decision to an independent hearing examiner designated by the director. Each appeal must be perfected by a letter addressed to the director and delivered to the director's office within 15 business days after the date that notice of the director's decision, addressed to the party with the right of appeal, is placed in the United States Mail. The letter of appeal must state that an appeal from the decision of the director is desired. The director may grant the applicant a hearing only if the applicant's notice of appeal is in writing and timely given. The hearing shall be conducted in accordance with section 1-9 of this Code and applicable state laws if the denial was based in whole or in part upon section 1-10 of
+
+this Code. Subject to any further appeal authorized by state law, the hearing examiner's decision shall be final. (Ord. No. 2014-754, § 2(Exh. A), 8-6-2014)
