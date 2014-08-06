@@ -1,0 +1,3 @@
+# Sec. 46-11.6. Operation and inspection of wheelchair accessible vehicles for hire.
+
+A permittee operating a wheelchair accessible vehicle pursuant to a valid permit may operate the wheelchair accessible vehicle beyond any applicable vehicle for hire age and mileage limitations prescribed in this chapter, provided the permittee submits the vehicle for inspection at a location authorized and identified by the director prior to the expiration of the permit, and the director determines that the wheelchair accessible vehicle for hire is in compliance with all applicable vehicle inspection provisions and any other conditions of operation prescribed by the director. (Ord. No. 2014-754, § 2(Exh. A), 8-6-2014)
