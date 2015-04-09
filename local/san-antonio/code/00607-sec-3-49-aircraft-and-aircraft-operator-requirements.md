@@ -1,0 +1,8 @@
+# Sec. 3-49. Aircraft and aircraft operator requirements.
+
+(a) All aircraft operating at the airport shall display on board the aircraft a valid airworthiness certificate issued by the FAA or appropriate foreign government and display on the exterior of the aircraft a valid registration number issued by the FAA or appropriate foreign government. No aircraft, excluding skid-equipped helicopters, shall operate on the airport unless equipped with a tail wheel or nose wheel; and, in addition, the main gear wheels shall have operating brakes, unless, with the permission of the director, who,
+before permission is given, shall investigate the circumstances under which time and place such aircraft is to be operated and determine that no danger exists to persons or property by reason of such operation. When any pilot of an aircraft that is not equipped with adequate brakes receives permission from the director to taxi such aircraft, such pilot shall not taxi such aircraft near buildings or parked aircraft unless an attendant is at the wing of the aircraft to assist the pilot. An aircraft with wings and tail higher than five (5) feet from the ground that does not have adequate brakes shall not be taxied on the airport, but shall be towed if it is necessary to move such aircraft.
+
+(b) All aircraft operating at the airport are required to have all mandatory aircraft lighting systems, as required by the FAA, operational during times required by the FAA.
+
+(c) All persons operating aircraft on the airport shall possess an appropriate license, issued by the FAA or appropriate foreign government. (Ord. No. 2015-04-09-0289, 1(Att. I), 4-9-15)
