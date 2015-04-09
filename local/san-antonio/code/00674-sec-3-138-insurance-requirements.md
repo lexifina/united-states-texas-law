@@ -1,0 +1,5 @@
+# Sec. 3-138. Insurance requirements.
+
+Anyone conducting a business or enterprise upon the airport must obtain insurance of such types and in such amounts as may be determined from time to time by the director. Insurance requirements may vary among different types of service providers and may be periodically adjusted to ensure that the city, airport passengers, and the interests of the public are adequately protected. Such insurance shall be issued by a company authorized to do business in the state and presented in a form and content acceptable to the director. Such insurance shall contain a statement naming the city as an additional insured. All such insurance policies shall provide for minimum of thirty (30) days' notice to the city prior to cancellation. The city shall have no duty to issue lease agreements or permits, or to pay or perform under contract until evidence of adequate insurance shall have been delivered to the city. All businesses shall be prohibited from commencing work until the proper notification of insurance has been delivered to the city.
+
+(Ord. No. 2015-04-09-0289, 1(Att. I), 4-9-15)
