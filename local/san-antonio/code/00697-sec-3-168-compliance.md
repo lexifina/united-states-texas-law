@@ -1,0 +1,5 @@
+# Sec. 3-168. Compliance.
+
+The director has the authority to enforce the provisions of this article. All persons on any part of the property comprising the airport shall be governed by these provisions and by other directives from the director relative to the use or occupation of property within the airport. This includes any permission granted directly or indirectly, expressly or by implication, to any entity or individual to enter upon or use the airport (including aircraft operators; vehicle operators; aircraft crewmembers and passengers; spectators and sightseers; occupants of private and commercial vehicles; officers, employees, customers, vendors, and suppliers of operators and lessees; and entities conducting business at the airport). All such permission granted is conditioned upon full and complete compliance with this chapter, and all applicable regulatory measures that may be promulgated by any governing body or agency having jurisdiction over the airport.
+
+(Ord. No. 2015-04-09-0289, 1(Att. I), 4-9-15)
