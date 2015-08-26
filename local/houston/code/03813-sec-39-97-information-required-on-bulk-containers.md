@@ -1,0 +1,7 @@
+# Sec. 39-97. Information required on bulk containers.
+
+(a) It shall be unlawful for any bulk container service provider to use or to provide any bulk container for the use of any other person within the city unless the name and telephone number of the bulk container service provider is posted and maintained thereon in the manner provided in this section.
+
+(b) The name and telephone number required to be posted by this section shall be printed on a vertical or nearly vertical surface upon the bulk container in proportional and proportionally spaced block letters and numbers not less than two and one-fourth inches in height having a brush stroke of not less than three-eighths inch in width, shall be of a solid color which contrasts with the background color upon which they are printed and shall be maintained in a clean condition at all times. Abbreviated names may be used, provided that the bulk container service provider notifies the director of public health and the solid waste management department director of the abbreviation. If the bulk container is designed for on-premise emptying, then the name and telephone number shall be printed on the side thereof which is intended for access by the truck or other mechanical device which empties the bulk container.
+
+(Code 1968, § 20-32; Ord. No. 81-1524, § 1, 8-11-81; Ord. No. 88-1643, § 7, 10-12-88; Ord. No. 90-635, § 95, 5-23-90; Ord. No. 93-514, § 66, 5-5-93; Ord. No. 2015-820, § 28, 8-26-2015)
