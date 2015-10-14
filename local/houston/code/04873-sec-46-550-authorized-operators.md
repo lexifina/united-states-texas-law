@@ -1,0 +1,5 @@
+# Sec. 46-550. Authorized operators.
+
+No wheelchair accessible vehicle used as a vehicle for hire shall be operated by anyone other than the permittee or an employee of the permittee or other person who may be operating the wheelchair accessible vehicle under a written agreement specifically incorporating therein any rules, regulations, and conditions as may be reasonably required by the director to ensure compliance with applicable laws and regulations. The permittee shall be responsible for any person operating under his permit whether the person is an employee or is a person operating under a written agreement. Any person operating a wheelchair accessible vehicle as a vehicle for hire on the streets or other public property of the city is presumed to be an employee of the permittee or to have entered into a written agreement with the permittee. Any person operating a wheelchair accessible vehicle as a vehicle
+
+for hire on the streets or other public property of the city shall be required to secure a license pursuant to article I of this chapter (Ord. No. 2015-998, § 6(Exh. A), 10-14-2015)
