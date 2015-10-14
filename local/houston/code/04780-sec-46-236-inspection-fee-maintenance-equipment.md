@@ -1,0 +1,11 @@
+# Sec. 46-236. Inspection fee; maintenance equipment.
+
+(a) Each permittee shall cause each limousine operated under his permit to be submitted for inspection by the director from time to time at intervals not exceeding 12 months as more particularly provided in section 46-237 of this Code. The director shall inspect each limousine before the permittee initially places the limousine into service and thereafter before January 1st of each year. The inspection compliance decal shall be affixed by the director to the windshield of the vehicle. It shall be unlawful to drive or to cause to be driven any limousine permitted under this division that does not have a current inspection compliance decal affixed by the director.
+
+Each permittee shall pay to the director an inspection fee stated for this provision in the city fee schedule for the inspection services described in this section for each limousine operated pursuant to this division.
+
+(b) All vehicles shall be maintained in a safe and sanitary condition at all times and shall always be maintained in good working condition.
+
+(c) All vehicles shall be air-conditioned and equipped with interior and exterior rearview mirrors, windshield washers and two-speed windshield wipers, proper headlights and taillights that shall be in operation from one-half hour before sunset to one-half hour after sunrise when the limousine is in operation. The inspection shall include, but not be limited to, the following items: Vehicle identification number; date of purchase; foot brakes; parking brake, headlights; taillights; brake lights; turn signal lights; license plate lights; horn; two-speed windshield wipers; interior and exterior rear vision mirrors; air conditioner; tires; muffler and tail pipe; condition of the body; condition of the fenders; condition of the paint; condition of the interior; current state inspection sticker; state license plates; speedometer readings; mileage; steering. Brakes, seat belts and all other safety, noise and antipollution requirements specified by the United States Government and the state shall be complied with at all times. The brakes shall always be kept in good working condition.
+
+(Ord. No. 2014-754, § 2(Exh. A), 8-6-2014; Ord. No. 2015-997, § 27, 10-14-2015)
