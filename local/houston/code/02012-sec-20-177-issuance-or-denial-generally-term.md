@@ -1,0 +1,5 @@
+# Sec. 20-177. Issuance or denial generally; term.
+
+Upon receiving the application for a license under this division, the health officer shall make an inspection of any vehicles to be used by the applicant or of the establishment for which a license is desired, and if such establishment or vehicles comply with the provisions and requirements of this article, as well as other ordinances of the city which pertain to the operation of such establishment or vehicles, then the health officer shall approve the application upon the payment of the license fee, and a license shall be issued to such applicant which shall be effective for one year from the date of issuance. In the event the health officer shall determine that such establishment of the applicant or any vehicle used by the applicant does not comply with the provisions of this article and other ordinances of the city which pertain to the operation of such establishments or vehicles, then the director of public health shall disapprove such application.
+
+(Code 1968, § 19-453; Ord. No. 07-1051, § 3, 9-12-07; Ord. No. 2015-820, § 14, 8-26-2015; Ord. No. 2015-1202, § 86, 12-2-2015)
