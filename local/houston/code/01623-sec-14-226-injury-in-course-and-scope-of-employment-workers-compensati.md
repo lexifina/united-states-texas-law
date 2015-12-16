@@ -1,0 +1,9 @@
+# Sec. 14-226. Injury in course and scope of employment, workers' compensation benefits and salary continuation.
+
+(a) In a circumstance in which an employee is injured in the course and scope of performing his duties on behalf of the city, the employee's department director may grant the injured employee an injury leave of absence not to exceed 12 months' duration. An employee who qualifies for workers' compensation income benefits under state law shall be paid in accordance with applicable state law for supplemental income or other benefits for which the injured employee may be eligible. In addition to statutory workers' compensation benefits, an injured employee may be paid supplemental salary continuation in an amount not to exceed in the aggregate the maximum of his base salary plus any permanent pay components, such as longevity pay, assignment pay or bilingual pay, to which the employee is regularly entitled. Salary continuation may only be paid in accordance with rules and terms promulgated by the mayor as required elsewhere herein.
+
+(b) Salary continuation benefits provided under this section shall not be charged to the available compensable sick leave plan time allowances or to the modified sick leave plan balance otherwise authorized in these provisions for compensable sick leave.
+
+(c) If, at the end of the first 12-month period of injury leave, the employee is still not able to return to full-time employment but medical prognosis indicates that the employee will be able to resume full-time employment following an additional period of treatment and/or convalescence, the city council may, upon the request of the department director with the concurrence of the director and the mayor, grant additional leaves of absence at full or reduced pay for a period not to exceed an additional 12 months, to be granted in increments of three months.
+
+(Ord. No. 2015-1300, § 2(Exh. A), 12-16-2015)
