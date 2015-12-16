@@ -1,0 +1,5 @@
+# Sec. 14-141. Who shall be laid off.
+
+When it becomes necessary to lay off one employee or more in the same classification in a department, the one or ones to be laid off shall be determined by the department director on the basis of this section. While there is no guarantee of reemployment for any laid-off employee, the names of all those laid off, who have received performance ratings reflecting acceptable performance or higher, shall be placed on a reemployment list for a period of one year. No employee in a regular position shall be laid-off while any probationary, temporary, part-time, seasonal, or emergency employee is performing comparable duties in the same department unless the department director determines that the continued use of such employees is necessary due to unpredictable work loads, seasonal or temporary work requirements, or related factors that make the use of regular full-time employees for the work impracticable or inefficient or would impair the quality of service of the department. Employees will be laid off by a combination of merit rating and seniority as provided in this ordinance.
+
+(Ord. No. 2015-1300, § 2(Exh. A), 12-16-2015)
