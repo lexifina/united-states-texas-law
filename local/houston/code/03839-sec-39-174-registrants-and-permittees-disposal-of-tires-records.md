@@ -1,0 +1,6 @@
+# Sec. 39-174. Registrants and permittees; disposal of tires; records.
+
+It shall be unlawful for any registrant or permittee to dispose of any tire transported by
+the registrant or permittee other than by the delivery of the tire to a tire disposer. Each registrant and permittee shall maintain daily records of the number of tires received and delivered. Each registrant and permittee shall obtain a receipt showing the number of tires, the names of the registrant, permittee and tire disposer and the registration or permit number of the registrant and permittee for all tires delivered. Each receipt shall be issued at least in duplicate and signed by both parties with one copy to be retained by the tire disposer and one copy to be retained by the registrant and permittee. Tire disposers who are also registrants or permittees shall maintain internal trip tickets in lieu of the receipts for tires that they transport. Permittees shall maintain records of the name and residence address of each driver (including the permittee if the permittee intends to act as a driver under the permit) who will be authorized to drive the permittee’s trucks, and their respective driver’s license numbers.
+
+(Ord. No. 2015-1032, § 3(Exh. A), 10-21-2015, eff. 1-1-2016)
