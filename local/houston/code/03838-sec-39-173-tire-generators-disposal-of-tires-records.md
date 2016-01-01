@@ -1,0 +1,5 @@
+# Sec. 39-173. Tire generators; disposal of tires; records.
+
+It shall be unlawful for any tire generator to cause or allow any tire to be transported upon any public street other than by a permittee. Each tire generator shall maintain daily records of the numbers of tires generated at each premises under his control and his disposition. A receipt showing the number of tires, the names of the tire generator and permittee and the permit number of the permittee shall be obtained by a permittee for each consignment of tires. Each receipt shall be issued at least in duplicate and signed by both parties with one copy thereof to be retained by the tire generator and one copy to be retained by the permittee. Tire generators who are also permittees shall maintain internal trip tickets in lieu of receipts for tires that they transport. For purposes of this article, TCEQ form 10304, entitled "Whole Used or Scrap Tire Manifest," or any successor form, is a sufficient receipt.
+
+(Ord. No. 2015-1032, § 3(Exh. A), 10-21-2015, eff. 1-1-2016)
