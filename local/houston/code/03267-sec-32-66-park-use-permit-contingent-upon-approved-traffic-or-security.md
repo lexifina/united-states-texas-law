@@ -1,0 +1,5 @@
+# Sec. 32-66. Park use permit contingent upon approved traffic or security precautions.
+
+If the director, after consulting with the police chief, determines the proposed park event may reasonably be expected to result in injury to persons or property, or create a riot or disturbance detrimental to the health, safety and welfare of the public, the director shall require traffic or security precautions be taken to permit the use of the authorized designated area. In such case, the director may issue the park use permit upon condition that the applicant must submit a written traffic or security proposal and obtain the director’s approval thereof prior to the proposed park event. The director shall not consider the content of expression or overall subject matter of the proposed park event in determining whether the provision of any traffic or security proposal shall be required. The traffic or security proposal shall be subject to review, approval and appeal in the same manner as a park use permit application under this article.
+
+(Ord. No. 2016-65, § 2(Exh. A), 1-20-2016)
