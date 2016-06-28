@@ -1,0 +1,3 @@
+# 20.02.032.5 Active recreation.
+
+"Active recreation" means recreational activities that are primarily designed with structured improvements and that require modification of natural landforms and can include the provision of service facilities, playing fields, or equipment. Examples of structured improvements may include playground equipment, sports fields, surfaced courts, swimming pools, skate parks, multipurpose centers and open play areas. Ancillary to these highly structured uses, active recreational facilities may include areas for informal recreational uses such as open playing fields and passive recreational activities such as sightseeing, hiking and picnicking. (Ord. No. 18531, § 2, 6-28-2016)
