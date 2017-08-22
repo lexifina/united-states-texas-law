@@ -1,0 +1,5 @@
+# 15.10.670 Notification of default condition(s).
+
+City will notify provider in writing of any default condition(s) pursuant to Section 15.10.660 above. Provider shall take immediate corrective action to eliminate any such condition(s) within thirty days of receipt of notice and shall confirm in writing to city when the noticed condition(s) has ceased or been corrected. If the nature of the violation is such that it cannot be fully cured within thirty days due to circumstances not under provider's control, the period of time in which provider must cure the violation will be extended for such additional time reasonably necessary to complete the cure, provided that: (1) provider has promptly begun to cure; and (2) provider is diligently pursuing its efforts to cure. If provider fails to discontinue or correct such condition(s) and/or fails to give the required confirmation within the foregoing time periods, city may take any remedy available under the law, including immediately terminating any permit.
+
+(Ord. No. 18717, § 1, 8-22-2017)
