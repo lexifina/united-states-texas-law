@@ -1,0 +1,3 @@
+# 2.06.090 Written fiscal note prepared by city manager.
+
+The city manager's office is instructed to prepare a written fiscal note identifying any agenda item for which there is not a current appropriation. The city manager's officer will also prepare a fiscal note on agenda items which involve substantial indirect costs or continuing costs or which represent a departure from the budget or standard procedures. Fiscal notes shall be provided to the mayor, representatives and city manager on the Friday prior to the council meeting. In the case of additions to the agenda, the city manager's office shall respond as soon as possible. The mayor, any representative or the city manager can request a fiscal note on any agenda item. (Ord. No. 18746, §§ 1, 2, 11-28-2017)
