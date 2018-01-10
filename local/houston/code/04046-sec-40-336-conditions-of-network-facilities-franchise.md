@@ -1,0 +1,52 @@
+# Sec. 40-336. Conditions of network facilities franchise.
+
+A network facilities franchise that is granted to any telecommunications provider under this
+article shall incorporate the terms of this article and be further subject to the following specific provisions, whether or not such terms are specifically included in such network facilities franchise:
+
+(1) *Enforcement.* The city attorney, or the city attorney’s designee, shall have the right to enforce all legal rights and obligations under the network facilities franchise without further authorization. The telecommunications provider shall provide the city access to all documents and records the city attorney deems reasonably necessary to assist in determining the telecommunications provider’s compliance with the network facilities franchise.
+
+(2) *Interference with public use prohibited.* The obligation and duty of a telecommunications provider to lay, construct, operate, lease, maintain, repair and replace the network facilities shall not interfere with the public use of the public way. Insofar as it is practical to do so, the telecommunications provider shall use existing network facilities in the provision of the services. The telecommunications provider shall provide and maintain current any information reasonably related to location or operation of the network facilities or services determined to be necessary by the city engineer or the director. The telecommunications provider shall maintain the network facilities in good order and condition, subject to ordinary wear and tear.
+
+(3) *Permit fees included in fee.* A portion of the fee due to the city under a network facilities franchise constitutes payment to the city for the cost of permits and inspections, or other similar approvals or submissions that a telecommunications provider is required to obtain for its work in the public way under a network facilities franchise. As a result, no additional fees shall be charged to the telecommunications provider. This subsection shall not be construed to waive any requirement relating to permitting, inspections or similar approvals or submissions other than the payment of separate fees.
+
+(4) *Permitting and plan approval.*
+
+a. *New construction permit.* Before commencing any work in the public way other than routine maintenance or emergency work (as described in subsections b. and c. below), a telecommunications provider shall apply for and obtain a new construction permit. The application shall include a written work description, including scale drawings with plan and profile, showing the network facilities’ location (or proposed location) and estimated depth of the network facilities (existing and proposed) in the immediate area of the proposed new construction. Such drawings and specifications shall be prepared, executed and sealed by a registered professional engineer, as may be required by the Texas Engineering Practice Act or by the city engineer. Such drawings and specifications will be reviewed by the city engineer and any comments will be provided to the telecommunications provider as soon as practicable. The telecommunications provider shall make any changes to the drawings and specifications requested by the city engineer.
+
+b. *Routine maintenance.* The Director of Houston Public Works may promulgate rules and procedures for routine maintenance of existing network facilities located in the public way, including but not limited to required notices by the telecommunications provider that the telecommunications provider shall provide, standards for street and curb repairs, and inspection of facilities and street repairs necessitated by such maintenance. Routine maintenance or repair performed on existing network facilities located in the public way shall be performed in a manner consistent with city standards promulgated by the Director of Houston Public Works.
+$\S 40-336$
+
+c. *Emergency repairs.* Emergency repairs requiring immediate work may be performed by the telecommunications provider and notice shall be given in writing to the Director of Houston Public Works within 24 hours following the commencement of such repairs. The notice shall state the nature of the emergency, the repairs required and an estimate of the time necessary to complete the repairs. The telecommunications provider shall apply for all required approvals, including those required under article XVII of this chapter as soon as reasonably practicable. Any work performed that is not consistent with city standards shall be corrected upon notice from the Director of Houston Public Works.
+
+d. *Payment of fees required.* The city is not required to grant any permit or approval to the telecommunications provider unless and until all fees due and payable pursuant to the network facilities franchise have been paid in full.
+
+e. *Other licenses and fees.* The telecommunications provider shall obtain and pay the cost of all licenses, permits, and certificates required by any statute, ordinance, rule or regulation of any state or federal regulatory body having jurisdiction over the conduct of its operations hereunder. The telecommunications provider shall give notice to the director of any revocation or failure to obtain any such license, permit or certificate affecting its performance hereunder within 15 days of such revocation or of the day upon which the telecommunications provider received actual or constructive notice of its failure to obtain such license, permit or certificate.
+
+f. *City engineer’s procedures.* Notwithstanding the above, the city engineer may promulgate procedures, applicable to all similarly situated telecommunications providers, regarding pre-approval of work in the public way by a telecommunications provider in circumstances that do not require detailed review of the proposed work.
+
+(5) *Work standards.* All work in the public way shall be performed in accordance with the city’s Standard Construction Specifications and Standard Construction Details, as such may be amended from time to time, and shall be subject to the regulation, control and direction of the Director of Houston Public Works. All work done in connection with the laying, construction, operation, maintenance, repair and replacement of the network facilities shall be in compliance with all applicable laws, ordinances, rules and regulations of city, the applicable county, the state, and the United States.
+
+(6) *Work in the public way.* Any work that constitutes an obstruction of a street for which a permit is required under section 40-362 of this Code shall only be performed in accordance with a permit issued under article XVII of this chapter.
+
+(7) *Restoration.* A telecommunications provider shall repair, clean up and restore the public way disturbed or affected during the maintenance, construction, repair, replacement or removal of the network facilities in accordance with article V of this chapter.
+
+(8) *Relocation or removal.* A telecommunications provider may be required to relocate its network facilities in any public way in accordance with article XVIII of this chapter.
+
+(9) *Subsequent rules and regulations.* The city council or the Director of Houston Public Works may make such other reasonable rules and regulations for the placement and manner of the network facilities as they may deem appropriate for the protection of the public and the
+public way and to avoid unreasonable interference with other uses or contemplated uses of the public way. Without limitation of the above, the city council may amend the rules or regulations to require that all network facilities constructed after the effective date of such amended rules be placed underground.
+
+(10) Inspections. The city engineer may perform inspections, upon 24 hour written notice from the city, of any network facilities located in the public way from time to time as deemed appropriate. A telecommunications provider may have a representative present during such inspection.
+
+(11) Abandonment of obsolete network facilities. Upon request by the city engineer, a telecommunications provider shall remove aerial facilities and/or facilities in conduits when such facilities are obsolete and no longer in service. When a telecommunications provider removes or abandons permanent structures in the public way, the telecommunications provider shall notify the city engineer in writing of such removal or abandonment and shall file with the city engineer the location and description of each facility removed or abandoned. The city engineer may additionally direct remedial measures as the city engineer may determine necessary for the public safety and the integrity of the public way.
+
+(12) Bonding. The telecommunications provider shall comply with all applicable requirements relating to the provision of bonds or other security to the city in connection with its work in the public way.
+
+(13) Tree trimming. A telecommunications provider, its contractors and agents may trim trees that are upon and overhanging the public way and public places of the city so as to prevent the branches of such trees from coming in contact with the telecommunications provider’s fiber or cables. At the option of the city, said trimming shall be done under the supervision and direction of the city or of any city official to whom said duties have been or may be delegated.
+
+(14) Indemnification and insurance. The network facilities franchise shall contain indemnity and insurance provisions in a form acceptable to the city attorney.
+
+(15) Default and termination; valuation. A network facilities franchise shall contain provisions relating to default and termination. For purposes of compliance with article II, section 17 of the charter of the city, unless the network facilities franchise provides otherwise, there shall be no requirement that the network facilities be purchased by the city upon termination of a network facilities franchise.
+
+(16) Other terms and conditions. The network facilities franchise may contain such other terms and conditions as the director and the city attorney may prescribe and city council may approve that are not inconsistent with the terms of this article.
+
+(Ord. No. 98-593, § 1, 7-22-98; Ord. No. 02-974, § 8, 10-30-02; Ord. No. 04-498, § 6, 5-26-04; Ord. No. 08-52, § 75, 1-16-08, eff. 1-26-08; Ord. No. 2010-831, § 2(Exh. A), 10-27-2010; Ord. No. 2018-11, § 49, 1-10-2018)
