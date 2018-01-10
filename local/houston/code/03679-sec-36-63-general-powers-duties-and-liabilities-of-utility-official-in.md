@@ -1,0 +1,5 @@
+# Sec. 36-63. General powers, duties and liabilities of utility official in administering W.A.T.E.R. Fund.
+
+The utility official shall establish and review procedures to ensure the selection of recipients for assistance in accordance with the criteria set forth in section 36-62. Subject to the criteria set forth in section 36-62, the utility official shall, establish all necessary administrative procedures including the promulgation of application forms and the designation of places where applications shall be received. The utility official shall select the recipients from those determined to be qualified based on the order their applications are received. Houston Public Works will be responsible for the accounting of funds and final disbursal of credits to the accounts of designated recipients in accordance with the criteria set forth in section 36-64.
+
+(Ord. No. 84-1919, § 1, 12-18-84; Ord. No. 86-435, § 1, 4-1-86; Ord. No. 90-635, § 78, 5-23-90; Ord. No. 92-23, § 3, 1-15-92; Ord. No. 93-514, § 56, 5-5-93; Ord. No. 2018-11, § 50, 1-10-2018)
