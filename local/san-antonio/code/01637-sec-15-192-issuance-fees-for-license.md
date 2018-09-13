@@ -1,0 +1,3 @@
+# Sec. 15-192. Issuance, fees for license.
+
+Upon delivery of the required application, as provided in section 15-191, and upon payment of two hundred twenty-three dollars ( $223.00) for one or two (2) swimming pools at the same location or on the same premises plus seventy-three dollars ($ 73.00) for each additional swimming pool at the same location or on the same premises, the health director or health officer shall issue a license to the applicant. (Ord. No. 94266, § 4, 8-2-01; Ord. No. 96404, § 2, 9-19-02; Ord. No. 2008-09-11-0777C, § 2, 9-11-08; Ord. No. 2018-09-13-0713, § 1(Att. C.4), 9-13-18)
