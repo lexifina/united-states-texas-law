@@ -1,0 +1,5 @@
+# Sec. 46-11.1. Tracking information and access to identifying information.
+
+For purposes of law enforcement, emergency response, and complaint resolution, all permittees and registrants shall collect, maintain, and provide to the director, on demand, all tracking information concerning the permittee’s or registrant’s licensees and vehicles, including access to the licensee’s identifying information. The provisions of this subsection shall only apply to permittees and registrants operating vehicles for hire equipped with global positioning satellite equipment or permittees and registrants using internet-enabled applications or digital platforms to send or transmit electronic, radio or telephonic communication through the use of a portable or handheld device, monitor, smartphone, or other electronic device or unit indicating the location of the passenger which information is then relayed to a vehicle for hire by radio or data communication of any type.
+
+(Ord. No. 2019-669, § 9, 9-4-2019)
