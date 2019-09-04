@@ -1,0 +1,7 @@
+# Sec. 46-242. Operation upon city airport property.
+
+No licensee shall operate a limousine upon the property of any city airport except for the purpose of discharging passengers whose trips originated elsewhere or for the purpose of rendering service to deplaning passengers who wish to be transported from the airports. No licensee shall park or stand his limousine upon airport property except for the purpose of actually loading or unloading passengers in accordance with a rental agreement executed under section 46-240 of this Code, nor shall any licensee enter or remain upon airport property unless his limousine has permanently affixed on the windshield an automatic vehicle identification tag in accordance with policies and procedures promulgated by the Director of the Houston Airport System. It shall be the duty of each licensee to present a copy of the rental agreement instrument required under section 46-240 of this Code to any Houston Airport System employee, administration and regulatory affairs department employee, or peace officer upon request to evidence compliance with this section. If the licensee fails to produce the rental agreement evidencing compliance, it shall be presumed in any prosecution under this subsection that the licensee’s presence upon the airport property was unlawful.
+
+(Ord. No. 2014-754, § 2(Exh. A), 8-6-2014; Ord. No. 2019-669, § 38, 9-4-2019)
+
+---
