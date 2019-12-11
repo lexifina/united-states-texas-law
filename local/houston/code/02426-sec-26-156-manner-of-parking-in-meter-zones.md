@@ -1,0 +1,5 @@
+# Sec. 26-156. Manner of parking in meter zones.
+
+Within the parking meter zones, all vehicles shall be parked parallel to the curb, unless otherwise indicated on the meter or by signage, curb markings, or other control system applicable to the meter. For parallel parking, no part of the curb side of the vehicle shall be parked at a distance greater than 18 inches from the curb. Where one parking meter has been installed on the meter pole for parallel parking, vehicles shall be parked along the curb so that the front of the vehicle is located opposite the parking meter. Where two meters have been installed on the meter pole for parallel parking, vehicles shall be parked along the curb so that either the front or rear of the vehicle is located opposite the parking meter, as applicable, based upon the relation of the meter locations to the parking spaces. Where a meter has been installed that controls two or more parking spaces, then the vehicles shall be parked in accordance with the signage or other control system applicable to the meter.
+
+(Ord. No. 07-464, § 7(Exh. B), 4-11-07; Ord. No. 2019-1015, § 9, 12-11-2019)
