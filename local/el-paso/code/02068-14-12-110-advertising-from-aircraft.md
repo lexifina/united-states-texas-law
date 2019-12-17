@@ -1,0 +1,3 @@
+# 14.12.110 Advertising from aircraft.
+
+No person shall make an exhibition flight by carrying banners on, distributing circulars or advertising matter from, or operating loud speaking device from any aircraft flying within the city limits, without first obtaining a permit from the city council. Such permit will not be granted if in the opinion of the city council the proposed operation will endanger persons or property or cause discomfort or annoyance to the public; nor in any case unless the aircraft and the person operating it are properly licensed by the Federal Aviation Administration. (Ord. No. 19007, § 1, 12-17-2019)
