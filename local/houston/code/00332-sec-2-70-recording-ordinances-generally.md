@@ -1,0 +1,5 @@
+# Sec. 2-70. Recording ordinances—Generally.
+
+The city secretary shall record all ordinances and keep a record book for that purpose. The transcriptions of such ordinances shall be in typewriting on loose leaves, numbered consecutively and shall be kept in a safe place until not less than 250 leaves or 500 pages of typewriting have accumulated when such leaves shall be bound securely in permanent book form. In lieu of such books, the city secretary may make and preserve permanent microfilm copies of said ordinances, which shall be appropriately indexed by number and subject matter or make and preserve copies of said ordinances in an electronic format stored or maintained in an electronic storage system or in a manner that enables searching or locating of said ordinances. The city secretary may also keep copies of said ordinances in such other form as the city secretary may consider most expedient. Such copies shall constitute official public records of the city.
+
+(Code 1968, § 2-128; Ord. No. 72-1871, § 1, 10-17-72; Ord. No. 2020-320, § 5, 4-15-2020)
