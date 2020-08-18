@@ -1,0 +1,5 @@
+# 10.20.052 Curfew—Construction.
+
+A. Severability is intended throughout and within the provisions of the curfew ordinance. If any provision, including inter alia any exception, defense, subsection, part, phrase, term or word, or the application thereof to any person or circumstance is held invalid or unconstitutional by valid judgment or decree of a court of competent jurisdiction, such holding shall not affect the validity of the remaining portions of the ordinance codified in this chapter, and such remaining portions shall remain in full force and effect.
+
+B. It is intended that the curfew ordinance be held inapplicable in any cases, if any, where its application would be unconstitutional. A constitutional construction is intended and shall be given. The city council does not intend to violate the Constitution of the state or the Constitution of the United States of America, and does not intend an interpretation of the ordinance or an application thereof which is absurd, impossible or unreasonable. (Ord. 12738 § 6, 1996: Ord. 10730 § 6, 1991) (Ord. No. 19082, §§ 4, 5, 8-18-2020)
