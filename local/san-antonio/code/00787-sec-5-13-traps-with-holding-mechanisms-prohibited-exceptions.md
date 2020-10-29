@@ -1,0 +1,7 @@
+# Sec. 5-13. Traps with holding mechanisms prohibited; exceptions.
+
+(a) No person shall set up or allow to be set up on his or her property steel jaw traps, spring traps with teeth or perforated edges on the holding mechanism, snares, or any type of trap with a holding mechanism designed in such a fashion as to reasonably ensure the cutting, slicing, tearing or otherwise traumatizing of the entrapped prey, for the purpose of ensnaring domestic or wild animals within the city limits, unless the use of such traps is specifically deemed necessary by the director of health in or for the control of communicable disease. This section is not to be construed to include those traps designed to kill common rodents, i.e., rats, mice, gophers and groundhogs; except that the owner is responsible for taking care that any of the above said "rodent" traps are not placed or used on or about his or her property in such a manner as to reasonably ensure the trapping of any other domesticated or wild animal, or of a human.
+
+(b) It shall be a prima facie violation of this section that the traps proscribed in this section were, in fact, set up by the person in question, or were allowed to be set up by the person in question; no intent or further culpable mental state shall be required to prove such a prima facie violation.
+
+(Ord. No. 2010-06-17-0555, § 1, 6-17-10; Ord. No. 2020-10-29-0772, § 1, 10-29-20)
