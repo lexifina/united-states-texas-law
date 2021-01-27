@@ -1,0 +1,20 @@
+# Sec. 15-1. Public policy; prohibited interest in city contracts; persons indebted to city.
+
+(a) It shall be against the public policy of the city as expressed by the city council for any employee of the city to bid on or to be awarded any contract being let by the city or to be pecuniarily interested, directly or indirectly, in any contract let by the city, or in any work done by the city, or in any matter wherein the rights or liabilities of the city are or may be involved.
+
+(b) It shall be against the public policy of the city as expressed by the city council for any firm, partnership or corporation, in which any employee of the city has any ownership interest in excess of one percent of the total ownership interest in such firm, partnership or corporation to bid on or to be awarded any contract being let by the city or to be pecuniarily interested, directly or indirectly, in any contract let by the city, or in any work done by the city or in any matter wherein the rights or liabilities of the city are or may be involved.
+
+(c) It shall be against the public policy of the city to enter into any contract or other transaction or business relationship or amend or extend any contract or business transaction that (i) requires the expenditure of funds equal to or exceeding the amount that requires the taking of competitive bids under state law, as amended from time to time, or (ii) grants a right, privilege, lease or franchise valued, in any one year period, in an amount equal to or in excess of the amount prescribed in (i) of this subsection, if the proposed contracting entity or any owner thereof is then indebted to the city or a qualifying entity, as set forth in article VIII of this chapter.
+$\S$ 15-1
+
+(d) It shall be against the public policy of the city to enter into, or to continue or extend, any contract if it is determined that a proposed or current contracting entity or person is an employer that has been convicted of wage theft, has been assessed an administrative penalty involving wage theft, or has been adjudicated in a civil action of engaging in wage theft by a court of competent jurisdiction, as set forth in article IV of this chapter.
+
+(e) In the event that any contract or work, purchase or sale, is found to have been made in violation of subsections (a) or (b) hereof, then the said contract or work, purchase or sale, shall be null and void and shall be discontinued, and new arrangements shall be entered into as in the case of the incipiency of such contract of work, purchase or sale.
+
+(f) It is a defense to prosecution under this section that the person contracting with the city is employed at one of the city’s golf or tennis facilities and has executed a concession contract with the city to teach golf or tennis lessons at such facilities at times outside the person’s regular working hours.
+
+(g) It is an exception under this section that an employee of the city or employee’s relative may participate in a city assistance program to the same extent as a member of the general public, which participation may be memorialized in a grant, loan, note, deed of trust, contract or other agreement between the city or the city’s agent and employee if the employee qualifies for assistance under such program in accordance with the laws, rules, regulations and guidelines applicable to the city assistance program. However, a city employee eligible to participate in a city assistance program under this subsection is prohibited from engaging in any one or more of the following activities as it relates to the employee or any of the employee’s relatives within the first, second, or third degree of consanguinity or affinity, as determined under Chapter 573, Texas Government Code:
+
+(1) Exercising any functions or responsibilities with respect to administering the city assistance program including determining eligibility to participate in the city assistance program; or
+
+(2) Participating in a decision-making process with regard to the city assistance program. (Ord. No. 2013-428, § 10(Exh. A), 5-8-2013, eff. 7-1-2013; Ord. No. 2013-1081, § 3, 11-20-2013; Ord. No. 2021-44, § 2, 1-27-2021)
