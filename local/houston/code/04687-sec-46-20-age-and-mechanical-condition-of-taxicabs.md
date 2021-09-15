@@ -1,0 +1,3 @@
+# Sec. 46-20. Age and mechanical condition of taxicabs.
+
+A licensee or permittee shall not drive or cause to be driven upon the streets of the city any taxicab vehicle that is more than 15 years old. For purposes of this requirement, a taxicab will be considered to be 15 years old on March 31st of the 15th year following the manufacturer’s model year of the vehicle, regardless of the purchase date or the date it was originally placed into service. (Ord. No. 2014-754, § 2(Exh. A), 8-6-2014; Ord. No. 2015-997, § 41, 10-14-2015; Ord. No. 2016-736, § 13, 10-5-2016; Ord. No. 2016-986, § 11, 12-14-2016; Ord. No. 2021-804, § 4, 9-15-2021)
