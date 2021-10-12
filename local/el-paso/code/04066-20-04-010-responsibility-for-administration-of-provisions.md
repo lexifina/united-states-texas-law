@@ -1,0 +1,3 @@
+# 20.04.010 Responsibility for administration of provisions.
+
+Responsibility for the administration of the provisions of this title shall be vested in the city council, the city plan commission, the planning and inspections department, the zoning board of adjustments, the fire department, the environmental services department, the streets and maintenance department, and the department of public health, in accordance with the provisions of this Code, including the provisions of this title. (Ord. 16817 § 1, 2008; Ord. 16653 § 2 (part), 2007) (Ord. No. 17442, § 4, 10-26-2010; Ord. No. 17801, § 1, 6-5-2012, eff. 6-11-2012; Ord. No. 19244, § 1, 10-12-2021)
