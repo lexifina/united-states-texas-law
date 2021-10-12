@@ -1,0 +1,25 @@
+# 20.08.020 Interpretative provisions.
+
+A. When used in connection with a particular use in the Table of Permissible Uses, the designations shall have the following connotations.
+
+1. **Permitted Use.** A "P" in a cell shall indicate that a use is allowed by right in the respective zoning district, and shall be subject to the general restrictions and performance standards found in Chapter 20.10 (Supplemental Use Regulations) and other applicable regulations of this title.
+
+2. **Accessory Use.** An "A" in a cell shall indicate that a use is allowed by right when it is incidental to a permitted use in the respective zoning district, and shall be subject to the general restrictions and performance standards found in Chapter 20.10 (Supplemental Use Regulations) and other applicable regulations of this title.
+
+3. **Special Permit Use.** An "S" in a cell shall indicate that a use is only allowed by special permit with a detailed site development plan approval in the respective zoning district obtained from the city council in accordance with Chapter 20.04 (Administrative Provisions), and shall be subject to the general restrictions and performance standards found in Chapter 20.10 (Supplemental Use Regulations) and other applicable regulations of this title.
+
+4. **Restricted Use.** A "D" in a cell shall indicate that a use is allowed in a special purpose district, excluding the R-F Ranch and Farm District, following detailed site development plan approval in accordance with Chapter 20.04 (Administrative Provisions), and shall be subject to the general restrictions and performance standards found in Chapter 20.10 (Supplemental Use Regulations) and other applicable regulations in this title.
+
+5. **Mixed Use.** A "Z" in a cell shall indicate that a use is allowed in a mixed use district (RMU, GMU, or IMU) as authorized by the City Council with specific use limitations and development standards, following approval of a master zoning plan in accordance with Chapter 20.04 (Administrative Provisions), and shall be subject to the general restrictions and performance standards found in Chapter 20.10 (Supplemental Use Regulations) and other applicable regulations of this title.
+
+6. **Special Exception Use.** An "E" in a cell shall indicate that a use is only allowed by special exception in the respective zoning district obtained from the Zoning Board of Adjustment in accordance with Chapter 20.04 (Administrative Provisions), and shall be subject to the general restrictions and performance standards found in Chapter 20.10 (Supplemental Use Regulations) and other applicable regulations of this title.
+
+7. **Uses Not Allowed.** An "X" in a cell shall indicate that a use is not allowed in the respective zoning district.
+
+8. **Supplemental Use Regulations.** The reference to a supplemental standard in any cell shall mean that the use in a respective zoning district is subject to additional standards and requirements found in Chapter 20.10 (Supplemental Use Regulations) of this title. The specific section number of the standard shall be noted in the column titled "Supplemental Standards." Provided, however, that any applicable performance or supplemental standard within Chapter 20.10 (Supplemental Use Regulations) of this title applying to a use shall be required whether or not references incorrectly or omitted from the Table of Permissible Uses.
+
+B. A use that may be interpreted to be permitted under more than one categorical or use description in the Table of Permissible Uses shall be required to satisfy the requirements of the most restrictive zoning district in which the use is allowed.
+
+C. A use particularly identified, whether or not the use may be interpreted to be permitted under more than one categorical or use description in the Table of Permissible Uses due to function or type, shall satisfy the requirements of the zoning district in which the use is particularly identified.
+
+(Ord. 16653 § 2 (part), 2007; Ord. No. 19244, § 11, 10-12-2021)
