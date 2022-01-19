@@ -1,0 +1,15 @@
+# Sec. 6-102. Impoundment generally.
+
+(a) It shall be the duty of the animal enforcement officers to take up and take charge of all dogs found to be running at large in contravention of section 6-101 of this Code, and to take the dogs to the BARC animal shelter or any other suitable place to be impounded and detained for a period as provided in subsection (b) or (c) of this section.
+
+(b) If a dog that has been delivered to the BARC animal shelter has a microchip or is wearing a city license tag not more than one year past the expiration date, a current local veterinarian's vaccination tag, or an identification tag, the director shall notify the owner of the dog by telephone, mail, email, or hand delivery that the dog has been received at the BARC animal shelter. The mailing or hand delivery of notice shall be deemed sufficient notice under this section if it is mailed or hand delivered to the owner at the address shown in the city's records for the license if the dog is wearing a city license tag, to the address shown in the local veterinarian's records if the animal is wearing a local veterinarian's tag, or to the address provided on the identification tag or obtained from the microchip.
+
+Dogs wearing a current local veterinarian's tag or an identification tag, or implanted with a microchip, shall be held in designated pens for the owner for six calendar days from the date the owner was notified by telephone, mail, email, or hand delivery. If the notice is delivered by mail, the six calendar days will begin on the date that the notice is delivered to the owner. A notice delivered by mail shall be deemed to be received on the earlier of the date it is actually received, or the third day following the date upon which the notice was deposited, properly addressed and with proper postage attached, in custody of the U.S. Postal Service. On the seventh calendar day following notice, title and sole ownership of the dog transfers to BARC animal services, the dog becomes the sole property of BARC animal services, and becomes subject to disposition as BARC animal services deems appropriate.
+
+(c) Except as provided in section 6-138(6) of this Code, any dog without an identification tag, a microchip, or a current local veterinarian's vaccination tag, or any dog with a city license tag more than one year past the expiration date shall be held at a BARC animal shelter facility for a period of 48 hours, after which title and sole ownership of the dog transfers to BARC animal services, the dog becomes the sole property of BARC animal services, and becomes subject to disposition as the director deems appropriate.
+
+(d) The director is authorized to negotiate with other local government agencies for the handling of animals under the provisions of this Code. Any contract that is the subject of negotiations must be approved and its execution authorized by city council as in other contracts entered into by the city.
+
+(Ord. No. 2022-44, § 2(Exh. A), 1-19-2022)
+
+Secs. 6-103—6-110. Reserved.
