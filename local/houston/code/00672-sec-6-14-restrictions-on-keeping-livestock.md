@@ -1,0 +1,9 @@
+# Sec. 6-14. Restrictions on keeping livestock.
+
+(a) It is unlawful for any person to keep, possess, or maintain any livestock on any uncovered parcel of land unless the parcel has a minimum area of 5,000 square feet for the first animal and 2,500 additional square feet for each additional animal.
+
+(b) It is unlawful for any person to keep, possess or maintain any livestock within 100 feet of any actual residence or building used for human habitation (other than that of the owner of such animal), or any restaurant, cafe, or other public eating place, or any church, school or hospital. The distance shall be measured in a straight line from the nearest point of the shed, stable, barn, pen or fenced enclosure or area in which the animal is contained to the nearest point of the actual residence or building used for human habitation, restaurant, cafe or other public eating place, or church, school or hospital.
+
+(c) Any enclosure or structure used to contain livestock pursuant to this section shall be constructed in accordance with any applicable standards and requirements provided in section 6-7 of this Code and the Building Code. However, the requirements provided in item (2) of section 6-7 of this Code shall not be applicable to enclosures or structures with a valid building permit in existence on or before March 26, 2014; provided, however, that any alteration, remodeling, or reconstruction of the enclosure or structure must meet the requirements provided in item (2) of section 6-7 of this Code. Additionally, the suspension or revocation of a valid building permit for any enclosure or structure subject to this special exemption shall result in the forfeiture of the privilege of use of the enclosure or structure and shall require compliance with the requirements provided in item (2) of section 6-7 of this Code.
+
+(Ord. No. 2022-44, § 2(Exh. A), 1-19-2022)
