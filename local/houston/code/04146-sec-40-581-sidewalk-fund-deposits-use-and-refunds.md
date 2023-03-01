@@ -1,0 +1,14 @@
+# Sec. 40-581. Sidewalk fund, deposits, use and refunds.
+
+(a) There is hereby established a special fund which shall be known as the "Sidewalk Fund", for the deposit of all fees paid in lieu of sidewalk construction under this article. Distribution of moneys from this account shall on appropriation by city council. A minimum of seventy percent of the fee collected shall be allocated for use on sidewalk project(s) within the corresponding sidewalk service area. The remaining funds may be allocated for priority projects in accordance with section 40-582.
+
+(b) The planning official shall account for all fees paid in lieu of sidewalk construction under this article with reference to the individual developments that generate the fee payment requirement. Any funds paid for such purpose must be obligated by the city within ten years after the date of deposit. If the funds are not obligated within the initial ten years, the planning official may request from the city council a time extension for a period not to exceed an additional five years for the expenditure of funds. Each extension request shall be submitted in writing by the planning official at least 60 days prior to the expiration date for the funds to be committed by the city and shall include a detailed justification for the extension request.
+
+(c) Funds in the sidewalk fund shall be used for the construction of sidewalks and shall not be used for general sidewalk maintenance or to pay for city staff overhead expenses. Indirect costs reasonably incurred in connection with the sidewalk construction may be covered by the fund. These indirect costs may include but are not limited to legal expenses, engineering and design costs, surveys, and sidewalk easement acquisition.
+
+(d) The planning official shall identify and record the sidewalk service area where each project site is located for any fee-in-lieu of sidewalk construction.
+
+(e) Other sources of funding may be allocated or deposited to the sidewalk fund to support the sidewalk construction projects paid for by the fund and will be separately accounted for.
+
+(f) Within 30 days of the final expiration of the period detailed in subsection (b), the planning official shall provide a "notice of eligibility for refund" to the current property owner indicating they are entitled to a refund in the amount equal the total sum of fee in lieu of sidewalk construction paid. Notice shall be given by letter via the United States Postal Service, postage paid to the applicant's name and address provided in subsection (c) of section 40-560. Notice shall be deemed given on the date the notice is mailed. The applicant must respond in writing to the planning official requesting the refund within one year of the notice or such claim to the refund shall be barred.
+(Ord. No. 2023-58, § 2(Exh. A), 1-25-2023, eff. 3-1-2023)
