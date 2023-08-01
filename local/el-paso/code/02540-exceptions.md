@@ -1,0 +1,5 @@
+# Exceptions:
+
+1. The City of El Paso, the County of El Paso, the El Paso Housing Authority, the State of Texas, other governmental entities that are, as a matter of law, exempt from having to pay permit fees, utility companies and other entities whose permit fees have been waived by franchise agreement or resolution of the city council, and the United States Government are exempted from the payment of the permit fees required in this chapter; provided, that only such construction as is owned, operated and maintained by such governmental agencies shall be exempted from payment of such permit fees. Also, provided that the city council may authorize the building official to waive the permit fees required in this chapter when the project for which the permit is issued is a city project. For the purpose of this subsection, a "city project" shall be a project that the city council finds to be for the benefit of the general public, and that is to be either constructed on property owned by the city or with funds provided in whole or part by the city.
+
+(Ord. No. 019528, § 1, 8-1-2023)
