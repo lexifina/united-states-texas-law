@@ -1,0 +1,3 @@
+# 12.85.010 Parking violations division established.
+
+There is created a parking violations division within the El Paso Municipal Courts of Record, hereinafter referred to as the municipal courts, which shall have original jurisdiction over cases involving violations of city ordinances and regulations and restrictions established pursuant thereto relating to the stopping, standing or parking of vehicles as contained in Titles 12 and 14 of this Code. The administrative adjudication of violations under this chapter is civil in nature. (Ord. 11051 (part), 1992; Ord. 10971 § 1 (part), 1992) (Ord. No. 17690, § 27, 12-6-2011; Ord. No. 019532, § 1, 8-15-2023)
