@@ -1,0 +1,15 @@
+# 1 Tex. Admin. Code § 20.275 - Exception from Filing Requirement for Certain Local Officeholders
+
+An officeholder is not required to file a semiannual report of contributions and expenditures if the officeholder:
+
+(1) is required to file with an authority other than the commission;
+
+(2) does not have a campaign treasurer appointment on file; and
+
+(3) does not accept more than the aggregate amount of political contributions or make more than the aggregate amount of political expenditures specified in Tex. Elec. Code § 254.095 , as amended by Figure 1 in 1 TAC § 18.31 during the reporting period.
+
+### Notes
+
+1 Tex. Admin. Code § 20.275
+
+The provisions of this §20.275 adopted to be effective December 31, 1993, 18 TexReg 9723; Amended by Texas Register, Volume 44, Number 51, December 20, 2019, TexReg 7881 , eff. 1/1/2020 ; Amended by Texas Register, Volume 45, Number 48, November 27, 2020, TexReg 8512 , eff. 1/1/2021 ; Amended by Texas Register, Volume 46, Number 53, December 31, 2021, TexReg 9234 , eff. 1/3/2022 ; Amended by Texas Register, Volume 47, Number 41, October 14, 2022, TexReg 6823 , eff. 1/1/2023 ; Amended by Texas Register, Volume 48, Number 44, November 3, 2023, TexReg 6463 , eff. 1/1/2024
