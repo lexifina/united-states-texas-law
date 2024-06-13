@@ -1,0 +1,8 @@
+# Sec. 16-1114. Nonconforming rights.
+
+Short term rentals (Type 2) in existence as of date of ordinance. Properties which are used as short term rental (Type 2) establishments as of date of ordinance adopting this article that can also provide written confirmation from the City of San Antonio Finance Department showing proof of registration and proof that their account is not in arrears with the City of San Antonio Finance Department for hotel occupancy tax collection, may be registered as short term rental (Type 2) establishments at the department of development services and upon such registration will be granted a permit, subject to compliance with requirements under this article. Registration of the short term rental (Type 2) establishment shall be complete with receipt of applicable permit. Registration is not transferable to another owner, operator, or location. Nonconforming rights shall not transfer with change of owner, and any short term rental permit shall be revoked by director. Notwithstanding the foregoing, for purposes of this subsection, the conveyance or transfer of a unit or property ownership to a legal entity controlled by or providing equitable ownership of the prior owner shall not constitute a change in owner. It shall be the obligation of any new property owner to apply for a new short term rental permit under this article, and to provide evidence satisfactory to director that ownership did not change, in order to maintain nonconforming rights hereunder.
+
+(Ord. No. 2018-11-01-0858, § 2, 11-1-18; Ord. No. 2024-06-13-0433, § 2, 6-13-24)
+
+1233 [The next page is 1253]
+[This page intentionally left blank.]
