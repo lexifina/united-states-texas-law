@@ -1,0 +1,11 @@
+# Sec. 166. Organization.
+
+(a) The City Council shall appoint an Ethics Review Board, to exercise the powers and duties established by this Charter. The Ethics Review Board shall consist of eleven members. The Mayor and each member of the City Council shall nominate one member of the Board. Each nominee shall be confirmed by a majority vote of the City Council. No member of the Board shall serve for more than three full terms. Members shall serve two-year terms coterminous with that of the City Council. Appointments made during an existing term shall be for the remainder of the unexpired term.
+
+(b) Members of the Board shall have good moral character and shall be residents of the city. No person appointed to the Board may be: a salaried city official or employee; an elected public official; a candidate for elected public office; an officer of a political party; or a person required by ordinance to register as a lobbyist. A member of the Ethics Review Board may be removed from office for cause by a majority vote of the City Council after a public hearing at which the member is provided the opportunity to be heard. Grounds for removal are: a failure to satisfy or to continue to satisfy the qualifications set forth in this section; a substantial neglect of duty; gross misconduct in office; inability to discharge the powers or duties of office; a violation of any provision of the ethics ordinance; or a conviction of a felony or crime of moral turpitude.
+
+(c) The City Council shall fill any vacancy on the Board by a person who will serve the remainder of the unexpired term. The nomination to fill a vacancy shall be made by the member of the City Council (or their successor) who had nominated the person whose successor is to be selected to fill the vacancy.
+
+(d) The City Council shall appropriate sufficient funds to the Ethics Review Board to ensure it may exercise all it powers under this Charter, enable it to perform the duties assigned to it, and to provide annual training and education of city officials and employees, including candidates for public office, pertaining to the ethics ordinance.
+
+(Ord. No. 99252, 5-27-04; Ord. No. 2024-08-08-0550, § 1, 8-8-24/Elec. 11-5-24)
