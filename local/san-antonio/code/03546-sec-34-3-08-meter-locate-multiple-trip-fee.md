@@ -1,0 +1,5 @@
+# Sec. 34-3.08. Meter locate multiple trip fee.
+
+If a customer’s request for onsite water and/or wastewater utility location services requires more than one trip to a specific address, the customer shall be assessed a fee of fifty-nine dollars ($ 59.00) for each additional trip. This fee amount is effective January 1, 2025. The fee amount shall be adjusted on January 1 of each year thereafter by the percentage difference (greater than zero (0)) between the Consumer Price Index for All Urban Consumers (CPI-U) as it is calculated by the United States Bureau of Labor Statistics at the end of the month of July prior to the next year and as it was calculated at the end of the month of July one (1) year earlier, and subsequently rounded to the nearest dollar. SAWS will periodically perform a cost of service analysis to ensure that the fee charged does not exceed the cost of providing the service.
+
+(Ord. No. 2022-11-10-0867, § 2(Att. II), 11-10-22; Res. No. 2023-198, 10-3-23; Res. No. 2024-227, § 7(Att. IV), 11-5-24)
