@@ -1,0 +1,48 @@
+# Sec. 10-5. Duties and powers of building official.
+
+(a) *General.* The building official is authorized and directed to enforce the provisions of this chapter. The building official has the authority to render interpretations of this chapter and to adopt policies and procedures in order to clarify the application of its provisions. Such interpretations, policies and procedures shall be in accordance with the intent and purpose of this chapter. Such policies and procedures shall not have the effect of waiving requirements specifically provided for in this chapter. The building
+official shall have the power to suspend or revoke city issued certificates of license and registration for cause.
+
+(b) Application and permits. The building official shall receive applications, review construction documents and issue permits for the erection, repair, alteration, addition, demolition, change of occupancy and relocation of buildings and structures, inspect the premises for which such permits have been issued and enforce compliance with the provisions of this chapter.
+
+(c) Preliminary meeting under article V. When utilizing the International Existing Building Code, as amended in article V, and when requested by the permit applicant or the building official, the building official shall meet with the permit applicant prior to the application for a construction permit to discuss plans for the proposed work or change of occupancy in order to establish the specific applicability of the provisions of this chapter.
+
+Exception: Repairs and Level 1 alterations.
+
+Building evaluation. The building official is authorized to require an existing building to be investigated and evaluated by a registered design professional based on the circumstances agreed upon at the preliminary meeting. The design professional shall notify the building official if any potential nonconformance with the provisions of this chapter is identified.
+
+(c) Notices and orders. The building official shall issue all necessary notices or orders to ensure compliance with the provisions with this chapter.
+
+(d) Inspections. The building official shall make all of the required inspections or may accept reports of inspection by approved agencies or individuals. Reports of such inspections shall be in writing and certified by a responsible officer of such approved agency or by the responsible individual. The building official is authorized to engage such expert opinion as deemed necessary to report upon unusual technical issues that arise, subject to the approval of the appointing authority.
+
+(e) Identification. The building official shall carry proper identification when inspecting structures or premises in the performance of duties under this chapter.
+
+(f) Impersonation prohibited. A person shall not impersonate the building official or designees through the use of a uniform, identification card, badge, or any other means. Any such impersonation shall be deemed a violation of this Code.
+
+(g) Right of entry. Where it is necessary to make an inspection to enforce the provisions of this chapter, or where the building official has reasonable cause to believe that there exists in a structure or upon a premises a condition which is contrary to or in violation of this chapter which makes the structure or premises unsafe, dangerous or hazardous, the building official is authorized to enter the structure or premises at reasonable times to inspect or perform the duties imposed by this chapter, provided that if such structure or premises is occupied that credentials be presented to the occupant and entry requested. If such structure or premises is unoccupied, the building official shall first make a reasonable effort to locate the owner or other person having charge or control of the structure or premises and request entry. If entry is refused, the building official has recourse to the remedies provided by law to secure entry.
+
+(h) Notice of defects. The building official shall examine, or cause to be examined, every building or structure or portion thereof reported as dangerous or damaged. If such is found to be unsafe as defined in this section, the building official shall give to the owner of such building or structure written notice stating the defects thereof. This notice shall require the owner or person in charge of the building, structure, or premise, within forty-eight (48) hours to commence either the required repairs or improvements or demolition and removal of the building or structure or portions thereof. All such work shall be completed within thirty (30) days from the date of notice unless otherwise stipulated by the building official. Service of notice shall be by certified mail made upon the owner or his agent. The designated period within which said owner or agent is
+required to comply with the order of the building official shall begin as of the date he received such notice.
+
+(i) Department records. The building official shall keep official records of applications received, permits and certificates issued, fees collected, reports of inspections, and notices and orders issued. Such records are retained in the official records for the period required for retention of public records.
+
+(j) Liability. The building official, members and alternate members of the building-related and fire codes board of appeals, or employees charged with enforcement of this chapter, while acting for the city in good faith and without malice in the discharge of the duties required by this chapter or other pertinent law or ordinance, are not civilly or criminally rendered liable personally and are relieved from personal liability for any damage accruing to persons or property as a result of any act, or by reason of an act or omission in the discharge of official duties. Any suit or criminal complaint instituted against an officer or employee because of an act performed by that officer or employee in the lawful discharge of duties and under the provisions of this chapter shall be defended by legal representative of the city until the final termination of the proceedings. The building official or any subordinate shall not be liable for cost in any action, suit or proceeding that is instituted in pursuance of the provisions of this chapter.
+
+(k) Approved materials and equipment. Materials, equipment, and devices approved by the building official shall be constructed and installed in accordance with such approval.
+
+(1) Appliance and fixture listing. Appliances and fixtures shall be tested and listed in published reports by approved agencies and shall be installed in accordance with all instructions included as part of such listing.
+
+(2) Used materials and equipment. The use of used materials which meet the requirements of this chapter for new materials is permitted. Used equipment and devices shall not be reused unless approved by the building official.
+
+(l) Modifications. Whenever there are practical difficulties involved in carrying out the provisions of this chapter, the building official has the authority to grant modifications for individual cases, upon application of the owner or owner’s authorized representative, providing the building official first finds that special individual reason makes the strict letter of this chapter impractical, and the modification is in compliance with the intent and purpose of this chapter, and that such modification does not lessen health, accessibility, life and fire safety, or structural requirements. The details of action granting modifications shall be recorded and entered in the files of the development services department.
+
+(m) Alternative materials, design and methods of construction and equipment. The provisions of this chapter are not intended to prevent the installation of any material or to prohibit any design or method of construction not specifically prescribed by this chapter, provided that any such alternative has been approved. An alternative material, design or method of construction shall be approved where the building official finds that the proposed design is satisfactory and complies with the intent of the provisions of this chapter, and that the material, method or work offered is, for the purpose intended, at least the equivalent of that prescribed in this chapter in qualify, strength, effectiveness, fire resistance, durability, and safety. Where the alternative material, design or method of construction is not approved, the building official shall respond in writing, stating the reasons why the alternative was not approved.
+
+(1) Research reports. Supporting data, where necessary to assist in the approval of materials or assemblies not specifically provided for in this chapter, shall consist of valid research reports from approved sources.
+
+(2) Tests. Whenever there is insufficient evidence of compliance with the provisions of this chapter, or evidence that a material or method does not conform to the requirements of this chapter, or in order to substantiate claims for alternative materials or methods, the building
+$\S 10-5$
+
+official has the authority to require tests as evidence of compliance to be made at no expense to the city. Test methods shall be as specified in this chapter or by other recognized test standards. In the absence of recognized and accepted test methods, the building official shall approve the testing procedures. Testing shall be performed by an approved agency. Reports of such tests shall be retained by the building official for the period required for retention of public records.
+
+(Ord. No. 2025-01-30-0075, § 1(Att. A), 1-30-25)
