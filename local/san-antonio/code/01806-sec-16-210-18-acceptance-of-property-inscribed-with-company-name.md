@@ -1,0 +1,4 @@
+# Sec. 16-210.18. Acceptance of property inscribed with company name.
+
+It is unlawful for any person who owns or operates a metal recycling entity, or the agents
+or employees, to purchase or receive an item of property that is marked with any form of the name or initials of a private company or that the person who owns or operates a metal recycling entity or agent or employee knows or should reasonably be expected to know belongs to a private company unless the person offering such property for sale presents at the time of such offer a written, signed statement from the seller attesting to lawful ownership of the property, a receipt from the lawful owner, or a written, signed statement from the lawful owner of the property providing that the seller has authorization to sell or otherwise transfer that property. (Ord. No. 2012-12-13-1006, §§ 2—51, 12-13-12; Ord. No. 2025-05-15-0352, § 2, 5-15-25)
