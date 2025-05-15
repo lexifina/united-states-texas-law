@@ -1,0 +1,10 @@
+# Sec. 16-210.15. Acceptance of property suspected stolen; peace officer requested holds; violation.
+
+(a) It is the duty of every person who owns or operates a metal recycling entity or the agents or employees of said entity to report immediately to the police department, by filing a formal complaint, any offer to sell to the person who owns or operates the metal recycling entity or the agents or employees of said entity, property that such person who owns or operates the metal
+recycling entity, or agents or employees of said entity have actual knowledge is stolen or by reasonable diligence should know is stolen, together with the identity, when known, and description of the person or persons making such offer. Such person who owns or operates the metal recycling entity or the agents or employees of said entity shall also report any property acquired by the person who owns or operates the metal recycling entity, that the person who owns or operates the metal recycling entity or agents or employees subsequently determine or reasonably suspect to be stolen property, and the person who owns or operates metal recycling entity, or agents or employees shall furnish such other information as might be helpful to the police in investigating the matter.
+
+(b) It is the duty of every person who owns or operates a metal recycling entity or agents or employees to hold all suspected stolen property in a secure place for sixty (60) days upon request by a peace officer. The person who owns or operates a metal recycling entity or agents or employees, may not process or remove the property from the premises before the 60th day after receipt of the request from a peace officer to hold the property unless the hold is released at an earlier time in writing by a peace officer of this state or a court order.
+
+(c) Failure to comply with any provision of this section is unlawful and punishable as provided in this division and grounds for the revocation of or the refusal to issue or renew any license required of a metal recycling entity under this division.
+
+(Ord. No. 2012-12-13-1006, §§ 2—51, 12-13-12; Ord. No. 2025-05-15-0352, § 2, 5-15-25)
