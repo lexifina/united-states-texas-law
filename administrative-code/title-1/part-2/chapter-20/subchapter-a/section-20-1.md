@@ -1,4 +1,4 @@
-# 1 Tex. Admin. Code § 20.1 - [Effective until 7/3/2025] Definitions
+# 1 Tex. Admin. Code § 20.1 - [Effective 7/3/2025] Definitions
 
 The following words and terms, when used in Title 15 of the Election Code, in this chapter, Chapter 22 of this title (relating to Restrictions on Contributions and Expenditures), and Chapter 24 of this title (relating to Restrictions on Contributions and Expenditures Applicable to Corporations and Labor Organizations), shall have the following meanings, unless the context clearly indicates otherwise.
 
@@ -52,11 +52,17 @@ The following words and terms, when used in Title 15 of the Election Code, in th
 
 (16) Unidentified measure--A question or proposal that is intended to be submitted in an election for an expression of the voters' will and that is not yet legally required to be submitted in an election, except that the term does not include the circulation or submission of a petition to determine whether a question or proposal is required to be submitted in an election for an expression of the voters' will. The circulation or submission of a petition to determine whether a question or proposal is required to be submitted in an election for an expression of the voters' will is considered to be an identified measure.
 
-(A) A group may have more than one principal purpose.
+(i) public statements;
 
-(B) A group has as a principal purpose accepting political contributions if the proportion of the political contributions to the total contributions to the group is more than 25 percent within a calendar year. A contributor intends to make a political contribution if the solicitations that prompted the contribution or the statements made by the contributor about the contribution would lead to no other reasonable conclusion than that the contribution was intended to be a political contribution.
+(ii) fundraising appeals;
 
-(C) The group may maintain specific evidence of contributions related only to political contributions or only to nonpolitical contributions. For example, the group may ask the contributor to make an indication when the contribution is made that the contribution is only a nonpolitical contribution.
+(iii) government filings;
+
+(iv) organizational documents; and
+
+(v) the amount of political expenditures made and political contributions accepted by the group and its members.
+
+(B) A group does not have a principal purpose of making political expenditures if it can demonstrate that not more than 49% of its overall expenditures are political expenditures.
 
 (i) the amount of money paid in compensation and benefits to the group's employees for work related to making political expenditures;
 
@@ -78,9 +84,9 @@ The following words and terms, when used in Title 15 of the Election Code, in th
 
 (VIII) insurance.
 
-(E) The group may maintain specific evidence of administrative expenses related only to political expenditures or only to nonpolitical expenditures. Specifically identified administrative expenses shall not be included in the proportion established by subparagraph (D)(iii) but allocated by the actual amount of the expense.
+(D) The group may maintain specific evidence of administrative expenses related only to political expenditures or only to nonpolitical expenditures. Specifically identified administrative expenses shall not be included in the proportion established by subparagraph (C)(iii) but allocated by the actual amount of the expense.
 
-(F) In this section, the term "political expenditures" includes direct campaign expenditures.
+(E) In this section, the term "political expenditures" includes direct campaign expenditures.
 
 (I) using such words as "vote for," "elect," "support," "vote against," "defeat," "reject," "cast your ballot for," or "Smith for city council;" or
 
@@ -152,4 +158,4 @@ The following words and terms, when used in Title 15 of the Election Code, in th
 
 1 Tex. Admin. Code § 20.1
 
-The provisions of this §20.1 adopted to be effective December 31, 1993, 18 TexReg 9714; Amended to be effective October 4, 1994, 19 TexReg 7433; Amended to be effective August 6, 2006, 31 TexReg 5910; Amended to be effective November 18, 2007, 32 TexReg 8305; Amended to be effective September 1, 2013, 38 TexReg 5697; Amended by Texas Register, Volume 39, Number 46, November 14, 2014, TexReg 8957 , eff. 11/19/2014 ; Amended by Texas Register, Volume 40, Number 43, October 23, 2015, TexReg 7392 , eff. 10/27/2015 ; Amended by Texas Register, Volume 40, Number 51, December 18, 2015, TexReg 9111 , eff. 12/24/2015 ; Amended by Texas Register, Volume 41, Number 25, June 17, 2016, TexReg 4429 , eff. 6/22/2016 ; Amended by Texas Register, Volume 42, Number 41, October 13, 2017, TexReg 5665 , eff. 1/1/2018 ; Amended by Texas Register, Volume 45, Number 13, March 27, 2020, TexReg 2155 , eff. 3/30/2020 ; Amended by Texas Register, Volume 45, Number 28, July 10, 2020, TexReg 4737 , eff. 7/13/2020 ; Amended by Texas Register, Volume 46, Number 28, July 9, 2021, TexReg 4131 , eff. 7/13/2021
+The provisions of this §20.1 adopted to be effective December 31, 1993, 18 TexReg 9714; Amended to be effective October 4, 1994, 19 TexReg 7433; Amended to be effective August 6, 2006, 31 TexReg 5910; Amended to be effective November 18, 2007, 32 TexReg 8305; Amended to be effective September 1, 2013, 38 TexReg 5697; Amended by Texas Register, Volume 39, Number 46, November 14, 2014, TexReg 8957 , eff. 11/19/2014 ; Amended by Texas Register, Volume 40, Number 43, October 23, 2015, TexReg 7392 , eff. 10/27/2015 ; Amended by Texas Register, Volume 40, Number 51, December 18, 2015, TexReg 9111 , eff. 12/24/2015 ; Amended by Texas Register, Volume 41, Number 25, June 17, 2016, TexReg 4429 , eff. 6/22/2016 ; Amended by Texas Register, Volume 42, Number 41, October 13, 2017, TexReg 5665 , eff. 1/1/2018 ; Amended by Texas Register, Volume 45, Number 13, March 27, 2020, TexReg 2155 , eff. 3/30/2020 ; Amended by Texas Register, Volume 45, Number 28, July 10, 2020, TexReg 4737 , eff. 7/13/2020 ; Amended by Texas Register, Volume 46, Number 28, July 9, 2021, TexReg 4131 , eff. 7/13/2021 ; Amended by Texas Register, Volume 50, Number 26, June 27, 2025, TexReg 3736 , eff. 7/3/2025
