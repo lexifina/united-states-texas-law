@@ -1,6 +1,6 @@
-# 1 Tex. Admin. Code § 10.1 - [Effective until 7/3/2025] Training Programs
+# 1 Tex. Admin. Code § 10.1 - [Effective 7/3/2025] Training Programs
 
-Upon approval of the commission, the executive director shall establish a program to provide training relating to the laws administered and enforced by the commission and related laws for:
+The executive director shall establish a program to provide training relating to the laws administered and enforced by the commission and related laws for:
 
 (1) members and members-elect of the legislature, to be held by January of each odd-numbered year;
 
@@ -12,4 +12,4 @@ Upon approval of the commission, the executive director shall establish a progra
 
 1 Tex. Admin. Code § 10.1
 
-The provisions of this §10.1 adopted to be effective December 31, 1993, 18 TexReg 9710.
+The provisions of this §10.1 adopted to be effective December 31, 1993, 18 TexReg 9710; Amended by Texas Register, Volume 50, Number 26, June 27, 2025, TexReg 3733 , eff. 7/3/2025
