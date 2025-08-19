@@ -1,0 +1,3 @@
+# 2.06.070 Timely submission of proposed legal documents.
+
+A copy of all proposed legal documents, including resolutions, contracts and ordinances shall be delivered to the mayor and each representative by the responsible department at the time the proposed legal document is placed on the agenda, or shall be submitted to the city clerk for posting on the city's website as provided in Section 2.06.040. If a copy of any proposed legal document has not been provided or made available to each member of the city council by noon on the fourth business day before the city council meeting, the city council may, at its option, table action on that document. (Ord. No. 18746, §§ 1, 2, 11-28-2017; Ord. No. 019780, § 3, 8-19-2025)
