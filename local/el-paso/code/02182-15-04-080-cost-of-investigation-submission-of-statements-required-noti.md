@@ -1,0 +1,3 @@
+# 15.04.080 Cost of investigation—Submission of statements required—Notice of filing and hearing.
+
+The city comptroller shall prepare and submit to the city council an itemized statement of such actual cost of such investigation, valuation or regulation. The city council shall, either at the conclusion of the investigation, valuation or regulation, or from time to time during its progress, cause notices to be served upon such public utility of the submission and filing of such itemized statement, and of a hearing to be held thereon, which such notice shall state the time and place of such hearing. (Prior code § 21-8)
