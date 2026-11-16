@@ -1,0 +1,3 @@
+# 20.02.1064 Swimming pool (commercial).
+
+"Swimming pool (commercial)" means any portable or permanent structure containing a body of water twenty-four inches or more in depth and containing one hundred fifty cubic feet (one thousand one hundred twenty-two gallons) or more of water and intended for recreational purposes and open to the public upon payment of a fee. (Ord. 16653 § 2 (part), 2007)
