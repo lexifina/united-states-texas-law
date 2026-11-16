@@ -1,0 +1,3 @@
+# 15.17.070 Construction of laws—FCC regulations.
+
+The regulations set forth in this chapter are in addition to and cumulative of any regulations enacted by the FCC or other laws for the regulation of cable television services and equipment rates. To the extent that these regulations are irreconcilable with the FCC regulations for cable television services and rates, the FCC regulations prevail. Where the city has enacted regulations which are more stringent or restrictive than the FCC regulations for cable television services and rates, the city's regulations shall prevail as permitted under FCC regulations or other applicable laws. (Ord. 11635 § 1 (part), 1993)
