@@ -1,0 +1,3 @@
+# 2.08.060 Duties—Generally.
+
+It shall be the duty of the city plan commission to formulate general plans and designs to promote the welfare, beauty and comfort of the city, to improve and develop means of transportation, ornamentation, drainage, sewerage and all other means of municipal improvement, and the commission shall, from time to time, submit to the city council, reports, maps and plans for such purposes, and it shall be the special duty of the city plan commission to consider, formulate and recommend plans for the elimination, in so far as may be practicable, of all grade crossings for all railways within the city, whether by removal of tracks or by the elevation or depression thereof. (Prior code § 2-6)
