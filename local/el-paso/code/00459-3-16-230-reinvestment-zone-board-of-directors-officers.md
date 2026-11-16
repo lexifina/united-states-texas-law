@@ -1,0 +1,3 @@
+# 3.16.230 Reinvestment zone board of directors—Officers.
+
+Each year the El Paso city council shall appoint one member of the board of directors to serve as chairman of the board for a term of one year that begins on January 1st of the following year. The board of directors may elect a vice chairman to preside in the absence of the chairman, or when there is a vacancy in the position of chairman. The board may elect other officers as it sees fit. If any member of the board is absent from three consecutive meetings of the board, the chairman or vice chairman of the board shall report this fact to the appointing authority so that consideration may be given to removal of such member. (Prior code § 8-29(b)(2)b)
