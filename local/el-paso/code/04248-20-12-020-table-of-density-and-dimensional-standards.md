@@ -1,0 +1,5 @@
+# 20.12.020 Table of density and dimensional standards.
+
+The Table of Density and Dimensional Standards found in Appendix B, adopted in its entirety and incorporated herein by reference, sets forth the regulations for minimum zoning district areas, minimum lot sizes, densities and heights, required setbacks, and other general standards as applicable to specific zoning districts. Where calculation of cumulative yard setbacks is permitted, all the individual minimum yard requirements (front, rear and side) as well as the minimum cumulative requirements must be satisfied. The minimum yards, height limits and open spaces, including lot areas required by this chapter, shall not be encroached upon or considered as required yard or open space for any other building, nor shall any lot area or lot dimension be reduced below the requirements of this ordinance, except as hereinafter provided. Additional development standards for specific uses and special purpose districts are also found in Chapter 20.10 of this title. In case of a conflict, the more restrictive standard shall apply. (Ord. 16761 § 1 (part), 2007; Ord. 16653 § 2 (part), 2007)
+
+---
