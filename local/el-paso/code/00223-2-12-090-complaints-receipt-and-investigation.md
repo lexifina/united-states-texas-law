@@ -1,0 +1,5 @@
+# 2.12.090 Complaints—Receipt and investigation.
+
+The commission is designated as the agency to receive and investigate:
+
+A. Complaints alleging discrimination in places of public accommodation because of race, color or religion as prohibited by Ordinance No. 2698 and codified as Sections 10.16.010 through 10.16.050 of this Code. In complaints arising out of alleged violations of Ordinance No. 2698 the commission shall endeavor by means of persuasion, education and conciliation to eliminate the alleged discriminatory practices. In the event the commission fails in its conciliation efforts, it shall forward a record of its proceedings, findings and recommendations to the city council. The actions of the commission under this subsection are to be in addition to the terms and provisions contained in Ordinance No. 2698 as previously passed. Nothing herein shall be taken to require a person aggrieved under Ordinance No. 2698 codified as Sections 10.16.010 through 10.16.050, to file any complaint with the commission before initiating legal action as authorized by Ordinance No. 2698. (Prior code § 7A-6)
