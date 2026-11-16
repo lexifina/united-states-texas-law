@@ -1,0 +1,8 @@
+# 17.04.040 Section 103.1 amended—Right of entry.
+
+Section 103.1, right of entry, of the Standard Housing Code is amended to read as follows:
+
+Right of Entry. Whenever necessary to make an inspection to enforce any of the provisions of this code, or whenever the building official or his authorized representative has reasonable cause to believe that there exists in any building or upon any premises any condition
+or code violation which makes such building or premises unsafe, dangerous or hazardous, the building official or his authorized representative may enter such building or premises at all reasonable times to inspect the same or to perform any duty imposed upon the building official by this code, provided that if such building or premises be occupied, he shall first present proper credentials and request entry; and if such building or premises be unoccupied, he shall first make a reasonable effort to locate the owner or other persons having charge or control of the building or premises and request entry. If such entry is refused, the building official or his authorized representative shall have recourse to every remedy provided by law to secure entry.
+
+When the building official or his authorized representative shall have first obtained a proper inspection warrant or other remedy provided by law to secure entry, no owner or occupant or any other persons having charge, care or control of any building or premises shall fail or neglect, after proper request is made as herein provided, to promptly permit entry therein by the building official or his authorized representative for the purpose of inspection and examination pursuant to this code. (Ord. 16984 § 1 (part), 2008; Ord. 13152 § 132, 1997; Ord. 9358 § 4, 1988: prior code § 13-49(3))
