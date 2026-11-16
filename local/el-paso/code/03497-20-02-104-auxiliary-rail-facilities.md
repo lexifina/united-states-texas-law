@@ -1,0 +1,3 @@
+# 20.02.104 Auxiliary rail facilities.
+
+"Auxiliary rail facilities" are accessory to and customarily found in connection with the operation of a railyard. These facilities include a freight station, energy conversion plant, power plant, police station, office, storage facility, fueling station, water station, sanding station, maintenance shop, utility and transmission plant, passenger station, diesel maintenance facility, interlocking tower, railroad repair shop, crew station for temporary lodging of railroad personnel, as well as all equipment and facilities utilized to accomplish the foregoing accessory uses. (Ord. 16653 § 2 (part), 2007)
