@@ -1,0 +1,3 @@
+# 13.40.110 Graffiti abatement—Removal of graffiti.
+
+The chief of police and his designees are authorized to develop, use and accept on behalf of the city, the signatures of property owners and authorized agents of property owners on the consent to entry and release of liability agreement required under Section 13.40.120 of this code. The chief of police and his designees are also authorized to accept, on behalf of the city, all donations given for graffiti removal purposes, including supplies and equipment which the chief or his designees determine are appropriate for use in graffiti removal. (Ord. 13326 § 2, 1997)
