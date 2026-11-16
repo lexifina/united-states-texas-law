@@ -1,0 +1,3 @@
+# Section 6.9-3 NEPOTISM PROHIBITED.
+
+Except in the case in which the City Manager or other person making the appointment appoints the highest scoring individual certified from a proper eligible list, or from a reinstatement list involving the appointment of a former incumbent, no person may be appointed to or reinstated in any classified position or appointed to any unclassified position who, at the time of appointment or reinstatement, is related in the manner described in Article III, Section 3.3B, to any member of the Council, the City Manager or other person making the appointment, the Human Resources Director, or the direct superior of the position being considered.
