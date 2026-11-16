@@ -1,0 +1,5 @@
+# Sec. 14-143. Transfer or demotion in lieu of layoff.
+
+An employee who is determined to be in line for layoff may be transferred, before the effective date of such layoff, to a position in the same classification in a different department or to a position in any other classification for which the employee is qualified in the same department, in lieu of being laid off, such transfer to be governed by conditions or procedures prescribed in these civil service rules and the availability of suitable positions that the department directors desire to fill. If a regular employee is in line for layoff from a position to which he was promoted within the preceding 12 months, he may be demoted to his previous classification, provided that there is
+
+a vacant position available in such classification that the department director desires to fill and further provided that the employee is willing to accept a pay reduction to the rate applicable for the classification to which the employee will be demoted.
