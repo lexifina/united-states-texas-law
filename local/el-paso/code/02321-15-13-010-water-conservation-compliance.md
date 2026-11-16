@@ -1,0 +1,5 @@
+# 15.13.010 Water conservation compliance.
+
+No person who uses water from the city water supply system, the management and control of which the city council delegated to the El Paso water utilities public service board (public service board) by Ordinance No. 752, shall make, cause, use or permit the use of water received from the public service board for residential, commercial, industrial, agricultural, governmental or any other purposes in a manner contrary to any provisions of this chapter. Provided further, that no person shall make, cause, use or permit the use of water in a manner contrary to Section 15.12.075 of the city code or Section 15.13.040 of this chapter, regardless of whether that water is received from the El Paso water utilities public service board. When used in this chapter, the terms "commercial," "industrial," and "residential" shall have the meaning and usage consistent with the usage of those terms under Title 20, Zoning, of the city code. (Ord. 14805 (part), 2001: Ord. 10503 § 2 (part), 1991)
+
+---
