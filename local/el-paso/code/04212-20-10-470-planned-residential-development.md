@@ -1,0 +1,3 @@
+# 20.10.470 Planned residential development.
+
+A. A planned residential development shall occupy at least the minimum site area established in the district regulations. City council may approve a special permit for a planned residential development with general lot sizes and setbacks below the minimum of the underlying zoning district. The proposed development shall additionally meet the following requirements necessary to protect the public health, safety and general welfare of the community and in order to foster the attractiveness of a residential development and its surrounding neighborhoods:
