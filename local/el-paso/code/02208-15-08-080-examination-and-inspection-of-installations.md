@@ -1,0 +1,3 @@
+# 15.08.080 Examination and inspection of installations.
+
+The city fire marshal, building inspector, electrical inspector, police officers and such other persons designated by the city, shall have power and it shall be their duty to examine and inspect from time to time all telegraph, telephone, electric light or other poles, gas pipelines, pipes and other fixtures in the public places within the city for the purpose of seeing that all of same are in a safe and suitable condition, and whenever any such item is found to be unsafe or unsuitable for the purpose for which it is used, the person using, possessing or maintaining same shall be notified and required to place same in a safe and suitable condition. (Prior code § 21-29)
