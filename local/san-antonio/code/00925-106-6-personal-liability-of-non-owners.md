@@ -1,0 +1,3 @@
+# 106.6 Personal liability of non-owners.
+
+An individual who is an employee of either the owner, management company, or of the tenant of real property for which a notice of violation of this code is issued, or of a company that manages the property on behalf of the property owner, is not personally liable for civil or criminal penalties resulting from the violation if, not later than the tenth business day after the date the notice of violation is issued, the individual provides the property owner's name, current street address, and telephone number to the enforcement officer or the official's superior.
