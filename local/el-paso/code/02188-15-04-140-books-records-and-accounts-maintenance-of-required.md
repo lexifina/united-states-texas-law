@@ -1,0 +1,3 @@
+# 15.04.140 Books, records and accounts—Maintenance of required.
+
+In order to aid and assist the city council in the performance of its duty in regulating public utilities which operate within the city and the rates charged by them, every person engaged in business as a public utility within the city shall keep and maintain at all times within the city, either the original or true copies of all books, records and accounts kept by such utility in anywise relating to the properties, operation and annual revenues and expenses of such utility in the city, and necessary or proper for consideration in fixing valuations for determining rates and the amount of return on utilities’ investments serving the city. (Prior code § 21-14)
