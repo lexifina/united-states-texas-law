@@ -1,0 +1,4 @@
+# 2.64.250 Minimum payments.
+
+If under the provisions of this chapter, an employee is entitled to retirement or disability pension, or a widow, child or children are entitled
+to death benefits under Section 2.64.230A, B or C and when the total monthly amount thereof as computed under the provisions of this chapter is less than seventy-five dollars, a minimum of seventy-five dollars per month shall nevertheless be paid. If an employee, or his widow, child or children, or either thereof, are entitled to repayment of the amount he himself has contributed to the pension fund, the minimum provisions of this section do not apply. Provided, if the employee is retired for disability under Section 2.64.210 and such disability is total and permanent and the result of a job-related injury or cause, the minimum monthly payment to the employee, regardless of length of service, shall be not less than two hundred and fifty dollars. (Prior code § 17-12)
