@@ -1,0 +1,3 @@
+# 20.02.054 Amusement game machine.
+
+"Amusement game machine" means a coin-operated machine or device which whether mechanical, electrical, electronic, digital or video, shall be ready for play by the insertion of a coin, metal slug or token, and may be operated by the public for use as a game, entertainment or amusement, the object of which is to achieve either a high or low score, which by comparison to the score of other players, whether playing concurrently or not, demonstrates relative skill or competence or indicates in any other way competitive advantage of one player or team over another, regardless of skill or competence, or for any other purpose other than the dispensing or vending of merchandise, music or service exclusively. (Ord. 16653 § 2 (part), 2007)
