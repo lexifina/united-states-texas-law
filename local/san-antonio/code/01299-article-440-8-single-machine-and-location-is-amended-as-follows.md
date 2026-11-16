@@ -1,0 +1,3 @@
+# Article 440.8, Single Machine and Location, is amended as follows:
+
+**440.8 Single Machine and Location.** An air-conditioning or refrigerating system shall be considered to be a single machine under the provisions of 430.87, Exception No. 1, and 430.112, Exception. The motors shall be permitted to be located remotely from each other. Air-conditioning and refrigeration equipment shall not be installed within a zone measured 900 mm (3 ft) horizontally and 2.5 m (8 ft) vertically from the top of a bathtub rim or shower stall threshold unless fully concealed above the ceiling. The zone shall be all-encompassing and include the space directly over the tub or shower stall.
