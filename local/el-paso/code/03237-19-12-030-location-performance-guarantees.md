@@ -1,0 +1,13 @@
+# 19.12.030 Location; performance guarantees.
+
+A. Subdivision Improvement Plans. The location of all fire hydrants, all water supply improvements and the boundary lines of special districts, private systems and certified water service areas, indicating all improvements proposed to be served shall be shown on the subdivision improvement plans and shall be in accordance with the rules and regulations of the El Paso Water Utilities/public service board (EPWU/PSB) and the City of El Paso, if applicable.
+
+B. Cost. The cost of installing all water supply improvements to be made by the developer, including off-site improvements, shall be included in the performance guarantees furnished by the developer.
+
+C. Location of Lines. Extension of water and wastewater lines shall be made along the entire frontage of the plat adjacent to a street or thoroughfare.
+
+1. If the subdivision is not adjacent to a thoroughfare, the extension of utilities shall be accomplished in such a manner as to allow future connections to said utilities by new subdivisions.
+
+2. If new subdivisions will never be constructed beyond a developing subdivision due to physical constraints, the utility manager and city manager, or designee may waive the requirement for construction of utility lines adjacent to or extending utility lines to beyond the subdivision at the time of final plat approval and prior to construction of the subdivision.
+
+D. Compliance with Other Regulations. Installation, operations and maintenance of utilities not specifically referenced herein shall comply with regulations of the TCEQ, and with any other applicable state rules and regulations, whichever is the most stringent requirement. (Ord. 16882 § 2 (part), 2008)
