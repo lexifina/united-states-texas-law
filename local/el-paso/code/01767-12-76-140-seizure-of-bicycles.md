@@ -1,0 +1,3 @@
+# 12.76.140 Seizure of bicycles.
+
+Any bicycle found in the possession of any person who fails or refuses to show a right to be in possession thereof, may be seized by any police officer without warrant and delivered to the police department, to be held until the person lawfully entitled to possession of the same can be ascertained. The municipal court, in connection with any proceeding pending before it and within its jurisdiction, may make such orders as may be just with reference to the possession of any bicycle or bicycle part or accessory which may have been seized hereunder. (Prior code § 20-127)
