@@ -1,0 +1,3 @@
+# 20.02.816 Reverse vending machine.
+
+"Reverse vending machine" is an automated mechanical device which accepts and mechanically processes at least one or more types of materials including, but not limited to, aluminum cans, glass and plastic bottles and issues a cash refund or a redeemable credit slip or other form of benefit; and the entire process is enclosed within the machine. In order to accept and temporarily store all container types in a proportion commensurate with their relative redemption rates, multiple grouping of reverse vending machines may be necessary. (Ord. 16653 § 2 (part), 2007)
