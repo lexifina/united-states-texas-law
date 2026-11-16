@@ -1,0 +1,3 @@
+# Sec. 9. Public Property Exempt from Execution Sale.
+
+The property, real and personal, belonging to the City of Houston, shall not be liable to be sold or appropriated under any writ of execution, nor shall the funds belonging to the City in the hands of any person be liable to garnishment, nor shall the City or any of its officers or agents be required to answer any writ of garnishment, served upon or issued against it, and a failure to do so shall not entail any liability upon the City, but if the Mayor of the City elects so to do, he may answer in a writ of garnishment for the City, in his discretion. (Act of 1905)
