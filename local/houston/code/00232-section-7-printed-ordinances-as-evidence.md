@@ -1,0 +1,3 @@
+# Section 7. Printed Ordinances as Evidence.
+
+All ordinances of the City of Houston published in book or pamphlet form, and purporting to be published "by authority of the City Council of the City of Houston," shall be received by all the courts of the State of Texas as prima facie evidence of the due passage and publication of such ordinances as appear therein; provided, that no person shall be precluded from showing by competent evidence that any ordinance published "by authority of the City Council of the City of Houston," as aforesaid, is not a true copy of the original ordinance. (Act of 1905)
