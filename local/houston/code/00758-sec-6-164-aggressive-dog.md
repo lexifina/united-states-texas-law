@@ -1,0 +1,3 @@
+# Sec. 6-164. Aggressive dog.
+
+Upon receipt of a sworn, written complaint by any person, in a form approved by the director, that any dog may be an aggressive dog, the director shall conduct an investigation. If upon investigation, the director reasonably believes that grounds exist to declare the dog an aggressive dog, he shall issue a written order containing the grounds for his determination to the registrant or owner of the dog by personal delivery, or by certified mail, return receipt requested. The order shall include all requirements for a registrant or owner of a dog determined to be aggressive as set forth in section 6-165 of this Code and the process for appeal of the determination.
