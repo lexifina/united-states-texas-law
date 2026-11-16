@@ -1,0 +1,3 @@
+# 20.02.586 Mobile service unit.
+
+"Mobile service unit" means a self-contained and self-powered vehicle that is equipped to operate as an extension of a licensed fixed base automobile and light truck lubrication business or as a mobile refueling station, in zoning districts where the fixed base business equivalent is a permitted use. All mobile service units must obtain an operator permit from the city. Mobile service units are additionally subject to all city code provisions including development standards in Section 20.10.365 and other applicable federal, state or local regulations. (Ord. 16653 § 2 (part), 2007)
