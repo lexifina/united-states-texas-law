@@ -1,0 +1,3 @@
+# Article 330.116, Sheath, is amended as follows:
+
+**330.116 Sheath.** Metallic covering shall be one of the following types: smooth metallic sheath, corrugated metallic sheath, or interlocking metal tape armor. The metallic sheath shall be continuous and close fitting. A nonmagnetic sheath or armor shall be used on single conductor Type MC. Supplemental protection of an outer covering of corrosion-resistant material shall be permitted and shall be required where such protection is needed. The sheath shall not be used as a current-carrying conductor. The cutting of the interlocking metal tape armor shall be performed with an approved rotary cutting tool designed for cutting MC cable.
