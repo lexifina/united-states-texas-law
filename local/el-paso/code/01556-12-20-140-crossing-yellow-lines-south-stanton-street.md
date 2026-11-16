@@ -1,0 +1,5 @@
+# 12.20.140 Crossing yellow lines—South Stanton Street.
+
+A. A double yellow line parallel to and thirty-nine feet from the west curbline of South Stanton Street shall be painted on the roadway of the street between the railroad tracks immediately north of the International Bridge and a point fifty feet south of the north rail of the second railroad track north of the bridge; and a double yellow line parallel to end thirty-one feet from the west curbline of said street shall be painted on the roadway between the second railroad track north of the bridge and the south line of Ninth Avenue. The north end of the first double line and the south end of the second double line shall be connected by a straight double yellow line painted on the roadway.
+
+N. Every driver of a southbound vehicle on the above described part of Stanton Street shall keep to the west of the above described double lines, and every driver of a northbound vehicle on said part of Stanton Street shall keep to the east of the double lines. (Prior code § 20-46.1)
