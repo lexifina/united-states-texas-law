@@ -1,0 +1,5 @@
+# 19.41.040 Reinstatement.
+
+A. Unless otherwise provided by this title, an applicant may request reinstatement of an expired application by filing a written request with the approving authority within thirty business days of the date of expiration. The request for reinstatement shall include a statement of the reasons why the application should be reinstated and extended. A request for reinstatement shall be processed and decided in the manner provided for an extension of an expiration period for more than one year. The expiration date shall not be extended for more than two years from the date a complete application was officially submitted.
+
+B. A reinstatement of an expired application is wholly discretionary, and the approving authority, in determining whether or not to grant reinstatement, shall consider any changes in development conditions in the area, new public health, safety and welfare concerns and regulations, and the application thereof to development of the land. (Ord. 16882 § 2 (part), 2008)
