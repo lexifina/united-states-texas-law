@@ -1,0 +1,7 @@
+# Sec. 40-65. Appeal from refusal.
+
+(a) If the director refuses to issue a permit applied for under any provision of this division, the applicant may, within 30 days after such refusal is communicated to him, appeal therefrom to the city council without other formality than filing with the city secretary a letter in duplicate signed by the applicant sufficient to show the fact of the refusal of his application, the reason (if any) stated therefor by the director, and the applicant’s desire to appeal from such refusal to the city council. The city council shall thereafter, upon such investigation and the hearing and considering of such evidence as it deems proper, either sustain or overrule the director’s action, by motion, resolution or ordinance. If the council overrules the director, he shall thereupon issue the permit, noting thereon and on the city’s duplicate original thereof, the fact that it is issued pursuant to council’s action in overruling his refusal to grant it in the first instance.
+
+(b) The action and decision of council shall be final; provided, the city council shall not order the issuance of a permit for any street work providing for the doing of work of a sort which is not adequate and suitable for the place to which and the purpose for which it is proposed to be done, taking into consideration the public welfare and safety, and the nature and density of traffic which may be expected to use the street in question.
+
+(Code 1968, § 41-65)
