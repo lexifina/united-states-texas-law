@@ -1,0 +1,4 @@
+# 20.02.016 Interpretation.
+
+In interpreting and applying the provisions of this title, they shall be held to be the minimum requirements for the promotion of the public safety, health, convenience, comfort, prosperity or general welfare. It is not intended by this title to interfere with, or abrogate or annul any easements, covenants, or other agreement between parties;
+provided, however, that where this title imposes a greater restriction upon the use of buildings or premises or upon height of buildings, or requires larger open spaces or lot dimensions than are imposed or required by other resolutions, ordinances, rules, regulations or by easements, covenants or agreements, the provisions of this title shall govern. (Ord. 16653 § 2 (part), 2007)
