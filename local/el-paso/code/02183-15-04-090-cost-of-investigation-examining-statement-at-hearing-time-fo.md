@@ -1,0 +1,3 @@
+# 15.04.090 Cost of investigation—Examining statement at hearing—Time for payment.
+
+At such hearing the city council shall examine the itemized statement filed and submitted by the city comptroller, shall accord the representatives of such utility a full and fair hearing concerning the accuracy and reasonableness of such itemized statement, and shall determine and fix by resolution the actual costs of such investigation, valuation or regulation to be paid by such public utility for each calendar year. Such public utility shall pay the amount of such actual costs within thirty days from the date of such resolution. (Prior code § 21-9)
