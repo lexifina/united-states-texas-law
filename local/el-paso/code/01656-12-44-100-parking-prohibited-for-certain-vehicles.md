@@ -1,0 +1,6 @@
+# 12.44.100 Parking prohibited for certain vehicles.
+
+A. No vehicle with or without trailers, and no trailers, exceeding nine feet in height, twenty-six feet in length or seven feet, eight inches in width, shall be parked for any period of time on any public street, alley, sidewalk, median, or any area between the curb line or the lateral lines of any roadway and the adjacent property line; except that said vehicles may be parked for a period not exceeding two hours, whether consecutive or not, during any eight-hour period for the purpose of loading or unloading goods or merchandise. This subsection does not apply to the area described in subsection B below.
+
+B. No vehicle with or without trailers, and no trailers, exceeding nine feet in height, twenty-six feet in length or seven feet, eight inches in width, shall be parked for any period of time on any
+public street, alley, sidewalk, median, or any area between the curb line or the lateral lines of any roadway and the adjacent property line, within the confines of Cotton St. to the west; Paisano St. to the south; Texas Ave. to the north; and Piedras St. to the east. (Ord. 16890 § 1, 2008: Ord. 14634 § 1, 2000: Ord. 13827 § 1, 1998; Ord. 12390, 1995: Ord. 12288 (Exh. A), 1995: prior code § 20-80.1)
