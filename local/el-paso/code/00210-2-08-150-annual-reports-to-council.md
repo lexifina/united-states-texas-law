@@ -1,0 +1,3 @@
+# 2.08.150 Annual reports to council.
+
+On or before August fifteenth of each year, the city plan commission shall make a written report to the mayor and city council of the work of the commission during the preceding year. Such reports shall summarize all recommendations made by the commission to the city council during the year, and all reference by the city council to the commission of matters for investigation, report or advice, together with the action of the city council, if any, taken thereon. Such report shall contain the general program of improvements for the city as shall be recommended by the commission, and may contain estimates of cost and recommendations as to the means of defraying the same. (Prior code § 2-15)
