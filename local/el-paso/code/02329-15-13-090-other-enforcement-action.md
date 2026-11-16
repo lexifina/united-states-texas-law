@@ -1,0 +1,3 @@
+# 15.13.090 Other enforcement action.
+
+Nothing contained in Section 15.13.080, or any other provision of this chapter, shall prevent either the public service board or the city from seeking compliance with or enforcement of this chapter, from seeking injunctive relief in a court of competent jurisdiction, or from utilizing any other civil or equitable remedy to enforce the provisions of this chapter. Both the city attorney's office and the public service board's attorney are authorized to institute injunctive relief or any other civil action deemed necessary to enforce compliance with the provisions of this chapter. The public service board's attorney has no authority for criminal enforcement under this chapter. (Ord. 14805 (part), 2001: Ord. 10503 § 2 (part), 1991)
