@@ -1,0 +1,3 @@
+# REFERENDUM ORDINANCES ADOPTED AT ELECTIONS
+
+Because Art. VIIb, the referendum and initiative article in the city charter, provides that ordinances adopted under its provisions may not be thereafter amended or repealed except as therein provided, such ordinances have until so repealed practically the same effect as charter provisions. The following brief statement is made of the subject matter of the ordinances below referred to, adopted at elections indicated and apparently never repealed or amended pursuant to the provisions of Art. VIIb (except as noted below), but without expression of opinion either as to their initial or present validity, effectiveness, or binding force, except to the limited extent below indicated:
