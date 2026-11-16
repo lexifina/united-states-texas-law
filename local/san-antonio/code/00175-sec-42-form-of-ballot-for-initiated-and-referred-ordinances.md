@@ -1,0 +1,3 @@
+# Sec. 42. Form of ballot for initiated and referred ordinances.
+
+Ordinances submitted to a vote of the electors in accordance with the initiative and referendum provisions of this Charter shall be submitted by ballot title which shall contain a clear, concise statement, without argument, of the substance of such ordinance. The ballot used shall have below the ballot title the following propositions, one above the other, in the order indicated: "FOR THE ORDINANCE" and "AGAINST THE ORDINANCE." Any number of ordinances may be voted on at the same election and may be submitted on the same ballot.
