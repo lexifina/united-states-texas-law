@@ -1,0 +1,5 @@
+# 12.08.200 Forwarding records of conviction.
+
+A. Within ten days after conviction or forfeiture of bond of a person upon a charge of violating any provision of this title or the state laws regulating traffic, the judge of the municipal court in which such conviction was had or bond was forfeited, shall prepare and immediately forward to the department of public safety of this state, an abstract of the record of such court covering the case in which such person was so convicted or bond was forfeited before him, which abstract must be certified by the person so required to prepare the same to be true and correct.
+
+B. Such abstract must be made upon a form furnished by the department of public safety and shall include the name and address of the party charged; the number, if any, of his operator's, commercial operator's or chauffeur's license, the registration number of the vehicle involved; the nature of the offense; the date of hearing, the plea, the judgment or whether bond was forfeited and the amount of the fine or forfeiture, as the case may be. (Prior code § 20-33)
