@@ -1,0 +1,3 @@
+# 9.28.040 Floors and racks for display of food products in the open.
+
+Curb or farmers’ markets in which fruit or vegetables or any other food products are exposed and offered for sale on racks, stands, platforms and in vehicles outside of business buildings shall have floors paved with concrete, asphalt, or other similar material for the entire surface area of the market. Display racks, stands or platforms on which fruits or vegetables or any other food products are displayed or offered for sale shall be of sufficient height so that all such fruit, vegetables or other food products shall be kept at a distance of not less than twenty-four inches above the floor pavement, and shall be so constructed that rats cannot harbor therein or thereunder. (Prior code § 12-57)
