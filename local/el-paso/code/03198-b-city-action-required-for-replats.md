@@ -1,0 +1,3 @@
+# B. City Action Required for Replats.
+
+Except as expressly stated otherwise in this chapter, any change to a recorded plat or a portion of a plat that has been filed for record including a note or restriction shown on the face of a plat shall be subject to approval by the city plan commission. The requirements and procedures for approval of such changes to a recorded plat shall be in accordance with the requirements and procedures for a final plat application under Chapter 19.04 of this article. A replat of four or fewer lots may be administratively approved as if it were a minor plat, in accordance with Chapter 19.06 provided public hearings and notice are not required.
