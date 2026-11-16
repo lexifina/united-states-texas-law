@@ -1,0 +1,3 @@
+# Section 6.4-1 CLASSIFICATION PLANS.
+
+The Human Resources Director shall update as necessary the classification and compensation plans of the City for the classified services and present such plans to the City Council as part of the annual budget. Such plans shall include the annual sick leave and vacation benefits to be provided, establish the factors that are authorized for use in the payment of different rates within the grades or calculating total compensation, and shall also include and address as necessary any reduction in compensation that is anticipated to occur during the next budget year. The classification and compensation plans may be adopted as part of the budget or by separate resolution or ordinance in conjunction with the adoption of the budget.
