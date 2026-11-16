@@ -1,0 +1,5 @@
+# Sec. 19-74. Lane-direction-control-signals.
+
+When lane-direction-control signals are placed over the individual lanes of a street or highway, vehicular traffic may travel in any lane over which a green signal is shown, but shall not enter or travel in any lane over which a red signal is shown.
+
+*State law reference—Similar provisions, Vernon’s Ann. Civ. St. art. 6701d, § 35A.*
