@@ -1,0 +1,3 @@
+# 20.02.036 Adult bookstore.
+
+"Adult bookstore" means an establishment having a majority of its stock in trade, books, magazines and other periodicals, "peep shows," film strips, video, electronic or digital recordings which are distinguished or characterized by their emphasis on pictorial, photographic, or cinematic representation of "specified sexual activities" or "specified anatomical areas" (as defined in this chapter), or an establishment with a section or segment devoted to the sale, rental or display of such material, where such section or segment comprises twenty percent or more of such establishment's stock in trade, sales or rentals. (Ord. 16653 § 2 (part), 2007)
