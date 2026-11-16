@@ -1,0 +1,3 @@
+# 18.02.106.2 Prescribed fees.
+
+Fees are established and required in conjunction with all permits and services provided under this title, including this Code and the technical codes, except as may be specifically excepted or provided otherwise. A permit, although issued, shall not be valid until all established fees have been paid for each of the various types of permits and services listed therein. An amendment to a permit shall not be valid until the additional established fee, if any, due to an increase in the estimated cost of the building, structure, electrical, plumbing, and mechanical or gas systems, has been paid.
