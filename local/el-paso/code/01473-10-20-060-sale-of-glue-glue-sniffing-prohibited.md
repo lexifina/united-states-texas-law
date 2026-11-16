@@ -1,0 +1,7 @@
+# 10.20.060 Sale of glue—Glue sniffing prohibited.
+
+A. No person shall sell, offer for sale, deliver or give to any person under the age of seventeen years, except to his brother, sister, son, daughter or legal ward, any glue, cement, paint, spray paint, paint thinner, lacquer, commercial solvent, or similar substance, containing one or more volatile solvents of one of the following generic types: aromatics, alcohols, ketones, esters, ethers, halogenated hydrocarbons, isocyanates, tetrahydro furans, diethyl sulfates, alkylonitriles and ethylene oxides.
+
+B. The provisions of subsection A of this section shall not apply when one of the substances named therein, or a similar substance, is sold, offered for sale, delivered or given simultaneously with and as part of a kit used for the construction of model airplanes, model boats, model automobiles, model trains, or other similar models.
+
+C. No person shall smell, sniff or inhale any glue, cement, paint, spray paint, paint thinner, lacquer, commercial solvent, or similar substance containing one or more volatile solvents of one of the generic types named in subsection A of this section, for the purpose of intoxication, or in such a way that intoxication results. "Intoxication" as used in this section means a condition in which the mental capacity is impaired, or the mental or physical effects of the toxic substance can be detected by ordinary observation. (Prior code § 15-20)
