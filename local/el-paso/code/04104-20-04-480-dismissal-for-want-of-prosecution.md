@@ -1,0 +1,7 @@
+# 20.04.480 Dismissal for want of prosecution.
+
+A. If an applicant fails to appear or be represented at the time his case is scheduled for hearing before the commission or the council, as the case may, in the discretion of the body holding the hearing, be postponed to a definite date, or may be heard without the applicant's presence or representation. If the applicant fails to appear or be represented at the postponed hearing his case may be automatically dismissed for want of prosecution. Before the date of the postponed hearing the applicant may ask for an extension of time, and the body before which the postponed hearing is to be held, may, if convinced that the delay requested is unavoidable and not due to the applicant's fault, extend the date of the postponed hearing by not more than sixty days.
+
+B. After a case is dismissed for want of prosecution the applicant cannot again apply for rezoning of the same property or any part thereof without filing a new application. All the procedures (including fees, notices and hearings) will apply as in the case of an original application; and the new application cannot be filed in less than twelve months from the date of dismissal, unless the commission finds that a substantial change in conditions has occurred since that date. (Ord. 16653 § 2 (part), 2007)
+
+---
