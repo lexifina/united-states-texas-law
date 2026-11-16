@@ -1,0 +1,3 @@
+# 12.76.170 Violation—Penalty.
+
+Any person who shall operate or ride a bicycle on any street, alley, highway, public square, or public park in the city in violation of this chapter, or who shall otherwise violate this chapter within the city, shall be deemed guilty of a misdemeanor and punished as provided in this section. In lieu of imposing a fine the judge may, in his discretion, if the owner of the bicycle consents thereto, impound the bicycle for any definite period of time. If the owner of the bicycle is a minor the bicycle shall not be impounded without the consent of his parent, guardian, or person standing in loco parentis. (Prior code § 20-129)
