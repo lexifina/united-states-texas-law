@@ -1,0 +1,3 @@
+# 3.40.060 Reports and remittances.
+
+On or before the last day of January, April, July, and October, every owner of a motor vehicle required to collect the tax imposed under this chapter shall file a report with the city comptroller showing the gross rental receipts for the immediately preceding quarter, as well as any other information which the city comptroller may reasonably require. Such owner shall, at the item of filing such report, pay over to the city comptroller the amount of taxes required to be collected for the rental of motor vehicles during the preceding quarter. (Ord. 13431 (part), 1997)
