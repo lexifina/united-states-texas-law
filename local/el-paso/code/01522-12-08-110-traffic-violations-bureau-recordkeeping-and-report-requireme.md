@@ -1,0 +1,3 @@
+# 12.08.110 Traffic violations bureau—Recordkeeping and report requirements.
+
+The traffic violations bureau shall keep records and submit summarized monthly reports to the clerk of the municipal court of all notices issued and arrests made for violations of the traffic laws and ordinances, and of all bonds collected by the traffic violations bureau (bond officer) and shall keep a summary record of the final disposition or present status of every traffic case as shown on the dockets of the municipal courts. Such records shall be so maintained as to show all types of traffic violations and the totals of each, as well as any and all other necessary and pertinent information required for the proper and efficient maintaining of all such records. (Prior code § 20-24)
