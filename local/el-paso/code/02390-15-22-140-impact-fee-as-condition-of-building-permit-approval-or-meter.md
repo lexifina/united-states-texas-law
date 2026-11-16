@@ -1,0 +1,3 @@
+# 15.22.140 Impact fee as condition of building permit approval or meter connection.
+
+New development occurring in any of the defined service areas shall not be connected to the city's water or wastewater system without payment of an impact fee in accordance with the provisions of this chapter. No building permit shall be issued without payment of an impact fee in accordance with the provisions of this chapter. If impact fees have not been collected in accordance with the provision of the impact fee ordinance and the development has been connected to the water and/or wastewater system, the El Paso Water Utilities may disconnect the service per their "Rules and Regulations" until such time as the impact fees are paid.
