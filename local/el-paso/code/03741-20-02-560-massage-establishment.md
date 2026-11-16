@@ -1,0 +1,3 @@
+# 20.02.560 Massage establishment.
+
+"Massage establishment" means a place of business that advertises massage therapy or offers massage therapy as a service. "Massage therapy" means the manipulation of soft tissue by hand or through a mechanical or electrical apparatus for the purpose of body massage and includes effleurage (stroking), petrissage (kneading), tapotement (percussion), compression, vibration, friction, nerve strokes, and Swedish gymnastics. The terms "massage," "therapeutic massage," "massage technology," "myotherapy," "body massage," "body rub," or any derivation of those terms are synonyms for "massage therapy." (Ord. 16653 § 2 (part), 2007)
