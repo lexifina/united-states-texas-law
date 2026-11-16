@@ -1,0 +1,3 @@
+# 10.12.040 Loitering on school grounds.
+
+No person shall loiter or loaf upon any public school grounds, or inside any building on such grounds, while such school is not in session; provided, however, this section not prohibit the lawful assembly of any group of persons upon the public school grounds or inside the buildings on such school grounds, when permission therefor shall have been granted by the school authorities; nor shall this section prohibit gatherings upon such grounds or within such buildings in connection with school or other functions held on such grounds or within such buildings. (Prior code § 15-14)
