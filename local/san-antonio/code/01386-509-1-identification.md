@@ -1,0 +1,5 @@
+# 509.1 Identification.
+
+Fire protection equipment shall be identified in an approved manner. Rooms containing controls for air-conditioning systems or fire protection systems shall be identified for the use of the fire department. Signs utilizing symbols shall have white reflective symbols on red background per guidelines found in NFPA 170. Signs shall be a minimum size of 4 inches by 6 inches, red background with white lettering with letters a minimum of .05-inch letter stroke. Approved signs required to identify fire protection equipment and equipment location shall be constructed of durable materials, permanently installed and readily visible. For exterior signs, heavy-gauge, sign-grade aluminum shall be used. Interior signs shall be constructed of rigid plastic, light-gauge aluminum or other approved, durable, water-resistant material.
+
+SECTION 510.1 EMERGENCY RESPONDER COMMUNICATIONS ENHANCEMENT SYSTEMS IN NEW BUILDINGS is amended to read as follows and by adding SECTION 510.1.1 EXEMPTIONS and SECTION 510.1.2 FAILURE TO COMPLY to read as follows:
