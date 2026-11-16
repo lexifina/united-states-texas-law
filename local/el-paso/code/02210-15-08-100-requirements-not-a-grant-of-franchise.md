@@ -1,0 +1,3 @@
+# 15.08.100 Requirements not a grant of franchise.
+
+This chapter does not grant a franchise to any utility or person to use the streets, easements, alleys and other public ways and shall never be so construed by the courts or otherwise, and the city reserves the right to cancel the privileges granted hereunder and refund the unearned rentals paid to the city; and the payment of the charges herein provided for shall not be construed as a waiver of any rights granted any such utility under the constitution and laws of the state or of the United States, nor to prejudice any claim thereof. (Prior code § 21-27)
