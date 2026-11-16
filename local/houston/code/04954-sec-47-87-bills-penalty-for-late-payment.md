@@ -1,0 +1,3 @@
+# Sec. 47-87. Bills; penalty for late payment.
+
+The water division will read the meter of each customer of untreated water for industrial and municipal uses on the first day of each calendar month and will render to each customer, on or before the tenth day of each month, a statement showing the quantity of water delivered, the payment which is due for water during the preceding month, and the time when payment is due. The statement will be mailed to such address as customers, from time to time, furnish the water division. If a customer fails to pay any amount when due, interest thereof shall accrue at the rate of ten percent per annum from the date when due until paid. The statements will refer to the penalty for late payment. (Code 1968, § 49-75)
