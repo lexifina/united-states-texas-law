@@ -1,0 +1,3 @@
+# 20.20.190 Appeal to the city council.
+
+Any applicant or the owner of any property located within three hundred feet of any landmark, or the owner of any property within the same historic district as the subject of the appeal, who is aggrieved by a ruling of the HLC concerning that landmark under the provisions of this section, may within fifteen days after the ruling of the HLC, appeal to the city council by filing written notice of such appeal with the city clerk. Following a public hearing to be held within sixty days of the filing of such notice of appeal, the city council may, by a simple majority vote, uphold or overturn any ruling of the HLC made pursuant to this chapter. (Ord. 16653 § 2 (part), 2007)
