@@ -1,0 +1,3 @@
+# 9.80.050 Permit—Wells less than fifty feet deep—Applicability of provisions.
+
+The provisions of this chapter shall not apply to wells or other openings less than fifty feet in depth; provided, however, the owner of any proposed well less than fifty feet in depth shall be required to apply for and receive from the superintendent of the department of water and sewerage a permit to construct such well, the application for which shall supply all the information required under Section 9.80.020, and for such permit the superintendent will charge and receive the fee provided for in Section 9.80.030. (Prior code § 23-18)
