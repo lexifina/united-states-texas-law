@@ -1,0 +1,60 @@
+# 12.88.080 Schedule VIII—Truck routes—General.
+
+In accordance with Section 12.40.090 and when signs exist giving notice thereof, no person shall operate any motor vehicle in excess of the dimensions specified in the section except upon any of the following streets or parts of streets; and furthermore, in accordance with Section 12.40.140 and when signs exist giving notice thereof, no person shall operate any vehicle whose weight and lading criteria fall within those specified in the section except upon any of the following streets or parts of streets:
+
+1. Airport from Montana to Fred Wilson;
+2. Airway from IH-10 to Airport;
+3. Alabama from McKelligon to Fred Wilson;
+4. Alameda from Paisano to the city limits;
+5. Americas from Zaragoza (S) to IH-10;
+6. Artcraft from Doniphan to TH-10;
+7. Border Highway from Santa Fe to Zaragoza;
+8. Carolina from Alameda to North Loop;
+9. Castner from Pendale to Zaragoza;
+10. Clark from Trowbridge to El Paso;
+11. Copia from Paisano to Montana;
+12. Delta from Trowbridge to Alameda;
+13. Desert North from Mesa to Transmountain;
+14. Desert South from Transmountain to Mesa;
+15. Doniphan from Transmountain to Racetrack (S);
+16. Dyer from Fred Wilson to city limits;
+17. El Paso Drive from Alameda (W) to Clark;
+18. Executive Center from Paisano to Mesa;
+19. Fonseca from Border Highway to Alameda;
+20. Fred Wilson from Alabama to Airport Road;
+21. Gateway East from Dallas to city limits;
+22. Gateway North from Delta to Paisano and from;
+23. Fred Wilson to city limits;
+24. Gateway South from city limits to Fred Wilson;
+25. Gateway West from city limits to Missouri;
+26. Hawkins from Viscount to North Loop;
+27. IH-10 from west city limits to east city limits;
+28. IH-10 from IH-10 to Paisano;
+29. Joe Battle from IH-10 to Railroad;
+30. Lee Trevino from IH-10 to Montwood;
+31. Lomaland from Rojas to IH-10;
+32. Marshall from Fred Wilson to Railroad;
+33. Martin Luther King, Jr. from Stan Roberts, Sr., to city limits;
+34. McCombs from Dyer to Stan Roberts, Sr.;
+35. McKelligon Canyon from quarry to Alabama;
+36. McRae from IH-10 to Montana;
+37. Mesa from Doniphan to Executive Center;
+38. Montana from Piedras to city limits;
+39. Montwood from McRae to Lee Trevino;
+40. North Loop from Trowbridge to city limits;
+41. Paisano from Sunland Park to Montana;
+42. Pendale from IH-10 to Castner;
+43. Piedras from Paisano to Montana;
+44. Railroad from Fred Wilson to Dyer;
+45. Resler from IH-10 to Mesa;
+46. Rojas from Lomaland to Joe Battle;
+47. Santa Fe from Yandell to Border Highway;
+48. Socorro from Alameda to city limits;
+49. Stan Roberts from Dyer to Martin Luther King, Jr;
+50. Sunland Park from Doniphan to Mesa;
+51. Tony Lama from Hawkins to IH-10;
+52. Transmountain from Railroad to Doniphan;
+53. Trowbridge from Montana to North Loop;
+54. US-54 from Border Highway to city limit;
+55. Zaragoza from the international bridge to;
+56. Americas and from North Loop to Montana. (Ord. 13561 § 3, 1998)
