@@ -1,0 +1,3 @@
+# Sec. 34-121.2. Pass-through of Water Uplift Assistance Program fee.
+
+The assessment of a pass-through of the Water Uplift Assistance Program fee (Water UAP fee) to all non-UAP water customers in the residential, general, and irrigation classes is authorized. The initial monthly pass-through of the Water UAP fee shall commence on or after January 1, 2023. Such initial pass-through, while estimated to be $0.1590 per thousand gallons of billed water consumption, is subject to change, based on the formula set out herein. The San Antonio Water System is delegated the authority to administratively adjust such pass-through on an annual basis, on or about January 1 of each year, in accordance with the following formula:
