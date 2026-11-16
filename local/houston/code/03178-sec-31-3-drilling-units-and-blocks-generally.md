@@ -1,0 +1,16 @@
+# Sec. 31-3. Drilling units and blocks generally.
+
+In order that the purpose and intent of this chapter shall be carried out and future drilling for
+
+---
+
+*Cross references—Exploring for or producing, refining, etc., petroleum at George Bush Intercontinental Airport/Houston (IAH) § 9-261 et seq.; buildings generally, Ch. 10; planning and development generally, Ch. 33; inspection permit for certain pipe lines, etc., in public rights-of-way, § 40-192 et seq.; pipelines, conduits, across, along, or under streets, sidewalks, etc., § 40-228 et seq.
+$\S 31-3$
+
+oil and gas within the city may proceed in an orderly manner, and for convenience and clarity in identifying the location of approved or proposed drilling locations, drilling units shall be described by use of the State Plane Coordinate System (Lambert) for the South Central Zone of Texas. For this purpose, the corporate limits of the city have been divided into blocks containing 640 acres and being 5,280 feet square. All blocks or portions thereof, which are located within the corporate limits of the city, are listed and described in an exhibit marked "A," attached to Ordinance No. 59-1887; styled "Lambert Coordinates Describing 640 Acre Blocks within the City Limits of the City of Houston" of record in the city secretary's office to which reference is here made for all purposes. The boundary lines of each block shall be contiguous with all adjacent blocks, as shown on said Exhibit "A." Each block shall be identified, as shown on said Exhibit "A," by the number of blocks distant it is located along the Lambert Coordinates north and west, north and east, south and east, or south and west from the intersection of coordinate $X = 3,150,000$ and $Y = 720,000$ , which intersection is about 2,500 feet northwest of the city hall of Houston. For example, S 10 W 5 will identify the block which is the tenth block south and the fifth block west of $X = 3,150,000$ and $Y = 720,000$ .
+
+A drilling unit for oil within the corporate limits of the city shall contain 40 acres and be 1,320 feet square. Each oil drilling unit shall be wholly within one of the blocks described in said Exhibit "A" and the four boundary lines of each oil drilling unit shall be contiguous to all adjacent oil drilling units. Each of the blocks, as described in said Exhibit "A," shall contain sixteen (16) oil drilling units and each oil drilling unit shall be identified by numbers, starting with the northwest corner oil drilling unit of each block and reading from left to right for four rows, as illustrated in the example appearing on a plat marked Exhibit "B," attached to Ordinance No. 59-1887, styled "Example—Illustrating the Manner in which each 640 Acre Block within the City of Houston is Divided into 40 Acre Oil Drilling Units," of record in the city secretary's office, to which reference is here made for all purposes. The boundary lines of
+
+each oil drilling unit may be further described by Lambert Coordinates, as illustrated in the example appearing in said Exhibit "B."
+
+A drilling unit for gas within the city shall contain 640 acres and be 5,280 feet square and the boundary lines of each such gas drilling unit shall be congruent with the boundary lines of one of the blocks described in said Exhibit "A." (Code 1968, § 30-4)
