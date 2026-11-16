@@ -1,0 +1,3 @@
+# A. Applicability.
+
+The city plan commission, upon an affirmative recommendation of the director of the parks and recreation department, may reduce the fees in lieu of parkland to be paid to the city as part of a subdivision application where additional recreational facilities beyond the minimum required improvements are provided. Up to a one hundred percent reduction of fees in lieu of parkland from the initial parkland dedication requirement proposed for single-family, two-family or multifamily development may be reduced depending upon the need for additional recreational facilities on new or existing parks.
