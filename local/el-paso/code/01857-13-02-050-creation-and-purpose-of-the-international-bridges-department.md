@@ -1,0 +1,5 @@
+# 13.02.050 Creation and purpose of the international bridges department.
+
+A. There is established the international bridges department in the City of El Paso, which shall generally provide for the capital and fiscal management and operation of city-owned international bridge crossings and parking meters.
+
+B. The primary function of the department shall be the capital and fiscal management and operation of city-owned international bridge crossings and parking meters, including the maintenance and upgrade of assets and facilities; facilitation of efficient and reliable cross border mobility and international commerce; the provision of convenient, efficient and reliable cross border mobility at an appropriate cost while facilitating international commerce; the expansion of facilities, assets and services where appropriate; the provision of collection and payment services for bridge tolls and parking meter fees, and the efficient management of parking meters; and to generally perform duties and services relating to areas of international crossings and parking meter concerns as to be determined by the city manager. (Ord. 16969 § 5, 2008)
