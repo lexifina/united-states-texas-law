@@ -1,0 +1,3 @@
+# E. Validation of Costs.
+
+The sub-divider shall provide documentation to the city manager or designee at the time of final plat application filing sufficient to establish the validity of the estimated cost(s) that will be used to determine the reduction in fees under this chapter. The documentation shall accompany the request for a reduction in fees. The director of the parks and recreation department shall evaluate the documentation submitted and shall approve the value and percentage of reduction prior to any reductions given under this chapter. In cases where the estimated cost(s) of the improvement(s) is disputed, the value shall be as finally determined by the director of the parks and recreation department.
