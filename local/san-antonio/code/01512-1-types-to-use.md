@@ -1,0 +1,3 @@
+# (1) Types to use.
+
+It shall be the duty of the owner, manager, tenant, or occupant of any dwelling, building, or premises to place household refuse, recycling, and organics in authorized containers for collection by city trucks in the manner prescribed below. Residents serviced by the city’s collection system shall be provided reusable, wheeled containers. Use of these containers is mandatory. Only city-provided containers will be serviced. Ownership of these containers belongs to the city. All materials placed out for collection must be within the container. No materials set outside or alongside the container will be collected.
