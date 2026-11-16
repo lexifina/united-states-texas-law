@@ -1,0 +1,5 @@
+# 19.37.010 Initiation of application.
+
+Initiation by Owner. An application for plat approval or a development permit may be initiated only by an owner of an interest in the land subject to the application, or the owner's designated agent. The application shall contain an affidavit of ownership to be signed by the owner of interest. If the applicant is a designated agent, the application shall include a notarized statement from the property owner authorizing the agent to file the application on the owner's behalf. (Ord. 16882 § 2 (part), 2008)
+
+---
