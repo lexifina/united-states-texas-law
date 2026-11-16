@@ -1,0 +1,5 @@
+# 7.24.040 Keeping horses and cattle—Restrictions.
+
+A. Except in a farm-ranch district, or zoning district in which a stockyard or stable is permitted, no person shall keep an equine or bovine on any premises the overall area of which is less than one-third of an acre for each equine or bovine kept, nor keep more equines or bovines than can be cared for under sanitary conditions and not create a public nuisance and in no event exceed the permitted number of adult equine or bovine, and their foals or calves up to six months of age.
+
+B. The number of equine or bovine permitted shall not exceed one adult per one-third acre for the first acre, one adult per one-half acre for the second acre, and two adults per acre for each additional acre over two acres of a single tract of land. The persons in lawful possession of the premises, as owner or tenant, may keep thereon equine or bovine belonging to others, but limited to number of equine or bovine on the premises and the area and distance requirements of this section and Section 7.24.030. (Ord. 16229 § 1 (part), 2006)
