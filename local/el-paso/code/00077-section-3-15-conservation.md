@@ -1,0 +1,3 @@
+# Section 3.15 CONSERVATION.
+
+The Council must, in consultation with the Public Service Board, and within two years following the adoption of this Charter, enact and maintain a comprehensive plan for the conservation of water and other natural resources. The plan shall take into consideration the impact on natural resources resulting from any governmental action, including, but not limited to, land use, zoning regulations, building code requirements, and development and operation of public facilities. The City shall continue to implement the plan by using such means as the Council makes available to acquire, conserve and preserve natural resources for future generations.
