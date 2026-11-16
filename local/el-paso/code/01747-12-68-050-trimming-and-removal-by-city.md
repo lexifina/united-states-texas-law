@@ -1,0 +1,3 @@
+# 12.68.050 Trimming and removal by city.
+
+The traffic engineer is authorized to remove, or cause to be removed, any tree, plant or object found between the opposite curblines in any street in the city, and to trim branches, limbs or foliage of any tree or plant which overhangs or grows above the area which lies between the opposite curblines of any street to a minimum clearance of ten feet above the street level at the curbline and graduated toward the center line of the street to a clearance of twelve feet above such centerline. The traffic engineer is further authorized to trim or remove any tree or plant which obstructs any traffic control device in the city. (Prior code § 20-157.5)
