@@ -12,36 +12,36 @@ This repository holds all 31 download groups listed by the Texas Legislative Cou
 | Folder | Act | Sections | Version date |
 | --- | --- | ---: | --- |
 | `constitution/` | Constitution of the State of Texas | 516 current; 1 per historical edition | 1995-11-07, 1997-11-04, 1999-11-02, 2002-11-05, 2003-09-13, 2025-11-04 |
-| `penal-code/` | Texas Penal Code | 467 | 2025-12-04 |
-| `property-code/` | Texas Property Code | 1,782 | 2026-01-01 |
-| `business-organizations-code/` | Texas Business Organizations Code | 1,362 | 2026-01-01 |
-| `agriculture-code/` | Texas Agriculture Code | 2,158 | 2025-09-01 |
-| `alcoholic-beverage-code/` | Texas Alcoholic Beverage Code | 833 | 2025-09-01 |
-| `auxiliary-water-laws/` | Texas Auxiliary Water Laws | 69 | 1989-09-01 |
-| `business-and-commerce-code/` | Texas Business & Commerce Code | 1,857 | 2026-09-01 |
-| `civil-practice-and-remedies-code/` | Texas Civil Practice and Remedies Code | 1,477 | 2025-12-04 |
-| `code-of-criminal-procedure/` | Texas Code of Criminal Procedure | 2,367 | 2026-04-01 |
-| `education-code/` | Texas Education Code | 5,743 | 2026-09-01 |
-| `election-code/` | Texas Election Code | 2,053 | 2025-12-04 |
-| `estates-code/` | Texas Estates Code | 1,898 | 2026-01-01 |
-| `family-code/` | Texas Family Code | 2,406 | 2025-12-04 |
-| `finance-code/` | Texas Finance Code | 2,836 | 2026-01-01 |
-| `government-code/` | Texas Government Code | 14,728 | 2026-10-01 |
-| `health-and-safety-code/` | Texas Health and Safety Code | 8,552 | 2026-09-01 |
-| `human-resources-code/` | Texas Human Resources Code | 1,623 | 2026-09-01 |
-| `insurance-code/` | Texas Insurance Code | 7,832 | 2026-01-01 |
-| `insurance-code-not-codified/` | Texas Insurance Code - Not Codified | 53 | 2011-09-01 |
-| `labor-code/` | Texas Labor Code | 1,796 | 2026-01-01 |
-| `local-government-code/` | Texas Local Government Code | 5,338 | 2026-06-01 |
-| `natural-resources-code/` | Texas Natural Resources Code | 2,297 | 2025-09-01 |
-| `occupations-code/` | Texas Occupations Code | 7,010 | 2026-09-01 |
-| `parks-and-wildlife-code/` | Texas Parks and Wildlife Code | 1,487 | 2025-09-01 |
-| `special-district-local-laws-code/` | Texas Special District Local Laws Code | 31,523 | 2026-01-01 |
-| `tax-code/` | Texas Tax Code | 2,125 | 2026-09-01 |
-| `transportation-code/` | Texas Transportation Code | 5,662 | 2026-09-01 |
-| `utilities-code/` | Texas Utilities Code | 1,766 | 2026-09-01 |
-| `water-code/` | Texas Water Code | 4,139 | 2026-09-01 |
-| `vernon-s-civil-statutes/` | Texas Vernon's Civil Statutes | 267 | 2025-10-01 |
+| `code/penal-code/` | Texas Penal Code | 467 | 2025-12-04 |
+| `code/property-code/` | Texas Property Code | 1,782 | 2026-01-01 |
+| `code/business-organizations-code/` | Texas Business Organizations Code | 1,362 | 2026-01-01 |
+| `code/agriculture-code/` | Texas Agriculture Code | 2,158 | 2025-09-01 |
+| `code/alcoholic-beverage-code/` | Texas Alcoholic Beverage Code | 833 | 2025-09-01 |
+| `code/auxiliary-water-laws/` | Texas Auxiliary Water Laws | 69 | 1989-09-01 |
+| `code/business-and-commerce-code/` | Texas Business & Commerce Code | 1,857 | 2026-09-01 |
+| `code/civil-practice-and-remedies-code/` | Texas Civil Practice and Remedies Code | 1,477 | 2025-12-04 |
+| `code/code-of-criminal-procedure/` | Texas Code of Criminal Procedure | 2,367 | 2026-04-01 |
+| `code/education-code/` | Texas Education Code | 5,743 | 2026-09-01 |
+| `code/election-code/` | Texas Election Code | 2,053 | 2025-12-04 |
+| `code/estates-code/` | Texas Estates Code | 1,898 | 2026-01-01 |
+| `code/family-code/` | Texas Family Code | 2,406 | 2025-12-04 |
+| `code/finance-code/` | Texas Finance Code | 2,836 | 2026-01-01 |
+| `code/government-code/` | Texas Government Code | 14,728 | 2026-10-01 |
+| `code/health-and-safety-code/` | Texas Health and Safety Code | 8,552 | 2026-09-01 |
+| `code/human-resources-code/` | Texas Human Resources Code | 1,623 | 2026-09-01 |
+| `code/insurance-code/` | Texas Insurance Code | 7,832 | 2026-01-01 |
+| `code/insurance-code-not-codified/` | Texas Insurance Code - Not Codified | 53 | 2011-09-01 |
+| `code/labor-code/` | Texas Labor Code | 1,796 | 2026-01-01 |
+| `code/local-government-code/` | Texas Local Government Code | 5,338 | 2026-06-01 |
+| `code/natural-resources-code/` | Texas Natural Resources Code | 2,297 | 2025-09-01 |
+| `code/occupations-code/` | Texas Occupations Code | 7,010 | 2026-09-01 |
+| `code/parks-and-wildlife-code/` | Texas Parks and Wildlife Code | 1,487 | 2025-09-01 |
+| `code/special-district-local-laws-code/` | Texas Special District Local Laws Code | 31,523 | 2026-01-01 |
+| `code/tax-code/` | Texas Tax Code | 2,125 | 2026-09-01 |
+| `code/transportation-code/` | Texas Transportation Code | 5,662 | 2026-09-01 |
+| `code/utilities-code/` | Texas Utilities Code | 1,766 | 2026-09-01 |
+| `code/water-code/` | Texas Water Code | 4,139 | 2026-09-01 |
+| `code/vernon-s-civil-statutes/` | Texas Vernon's Civil Statutes | 267 | 2025-10-01 |
 
 ## Source and dates
 
