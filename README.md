@@ -7,7 +7,7 @@
 
 Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is the law of Texas, United States, which global-law reads at `united-states/texas/acts/`.
 
-This repository holds all 31 download groups listed by the Texas Legislative Council, including the Constitution and Vernon's Civil Statutes. The Constitution has Council editions dated March 1996, February 1998, January 2000, January 2003 and November 2003, followed by the current text. The earlier editions are complete single-file snapshots. The other 30 groups have one current-text version per section. Session laws and regulations are outside this record.
+This repository holds all 31 download groups listed by the Texas Legislative Council, including the Constitution and Vernon's Civil Statutes. The Constitution has Council editions dated March 1996, February 1998, January 2000, January 2003 and November 2003, followed by the current text. The earlier editions are complete single-file snapshots. The other 30 groups have one current-text version per section. Since 2026-11-30 it also holds session laws (`session-laws/`), the Texas Administrative Code (`administrative-code/`), the Texas Register (`register/`), court rules (`court-rules/`) and city codes (`local/`).
 
 | Folder | Act | Sections | Version date |
 | --- | --- | ---: | --- |
